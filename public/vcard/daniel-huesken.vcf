@@ -10,7 +10,7 @@ EMAIL;CHARSET=UTF-8;TYPE=HOME,INTERNET:mail@danielhuesken.de
 EMAIL;CHARSET=UTF-8;TYPE=WORK,INTERNET:info@huesken.it
 EMAIL;CHARSET=UTF-8;TYPE=WORK,INTERNET:info@makler-huesken.de
 ADR;CHARSET=UTF-8;TYPE=WORK:;;Konrad-Adenauer-Ring 104;Rheine;NRW;48429;Germany
-URL;CHARSET=UTF-8:https://me.danielhuesken.de
+URL;TYPE=HOME;CHARSET=UTF-8:https://me.danielhuesken.de
 URL;TYPE=WORK;CHARSET=UTF-8:https://huesken.it
 URL;TYPE=WORK;CHARSET=UTF-8:https://makler-huesken.de
 URL;TYPE=HOME;CHARSET=UTF-8:https://danielhuesken.de
