@@ -51,6 +51,7 @@ const vcardPayload = [
   'TITLE:IT-Administrator & Entwickler · Digital Engineer · Versicherungsmakler',
   'TEL;TYPE=WORK,VOICE:+4959718631521',
   'EMAIL;TYPE=INTERNET:danielhuesken@gmail.com',
+  'EMAIL;TYPE=INTERNET:mail@danielhuesken.de',
   'EMAIL;TYPE=WORK,INTERNET:info@huesken.it',
   'EMAIL;TYPE=WORK,INTERNET:info@makler-huesken.de',
   'ADR;TYPE=WORK:;;Konrad-Adenauer-Ring 104;Rheine;;48429;Germany',
