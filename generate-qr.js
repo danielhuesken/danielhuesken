@@ -56,6 +56,7 @@ const vcardPayload = [
   'EMAIL;TYPE=WORK,INTERNET:info@makler-huesken.de',
   'ADR;TYPE=WORK:;;Konrad-Adenauer-Ring 104;Rheine;;48429;Germany',
   'URL;TYPE=HOME:https://me.danielhuesken.de',
+  'URL;TYPE=HOME:https://danielhuesken.de',
   'END:VCARD',
 ].join('\n');
 
