@@ -60,6 +60,19 @@
     }
   }
 
+  /* Lange deutsche Wörter und E-Mail-Adressen dürfen auf schmalen Displays (320 px) umbrechen */
+  h1,
+  h2,
+  h3,
+  h4 {
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+
+  a[href^='mailto:'] {
+    overflow-wrap: anywhere;
+  }
+
   html.light {
     color-scheme: light;
   }
