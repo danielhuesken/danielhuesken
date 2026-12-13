@@ -1,0 +1,48 @@
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .json .txt .md .xml .vcf
+AddType font/woff2 .woff2
+AddType text/vcard .vcf
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTPS} off
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+    RewriteRule ^\.well-known/webfinger https://troet.cafe/.well-known/webfinger?resource=acct:danielhuesken@troet.cafe [R=302,L]
+    RewriteRule ^\.well-known/host-meta https://troet.cafe/.well-known/host-meta [R=302,L]
+    RewriteRule ^\.well-known/nodeinfo https://troet.cafe/.well-known/nodeinfo [R=302,L]
+    RewriteRule ^(@danielhuesken|mastodon)/?$ https://troet.cafe/@danielhuesken [R=302,L]
+    RewriteRule ^security\.txt$ /.well-known/security.txt [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set Strict-Transport-Security "max-age=31536000"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+</IfModule>
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript
+    AddOutputFilterByType DEFLATE application/javascript application/x-javascript application/json application/xml application/xhtml+xml
+    AddOutputFilterByType DEFLATE image/svg+xml text/vcard image/x-icon
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access plus 1 month"
+    ExpiresByType text/html "access plus 0 seconds"
+    ExpiresByType application/json "access plus 0 seconds"
+    ExpiresByType application/xml "access plus 0 seconds"
+    ExpiresByType text/xml "access plus 0 seconds"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/x-icon "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType text/vcard "access plus 1 day"
+    <IfModule mod_headers.c>
+        Header append Cache-Control "public"
+    </IfModule>
+</IfModule>

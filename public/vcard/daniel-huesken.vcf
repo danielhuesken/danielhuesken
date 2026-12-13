@@ -1,0 +1,21 @@
+BEGIN:VCARD
+VERSION:3.0
+FN;CHARSET=UTF-8:Daniel Hüsken
+N;CHARSET=UTF-8:Hüsken;Daniel;;;
+GENDER:M
+TITLE;CHARSET=UTF-8:IT-Administrator & Entwickler (MLOps) · Digital Engineer · Versicherungsmakler
+TEL;TYPE=WORK,VOICE:+4959718631521
+EMAIL;CHARSET=UTF-8;TYPE=HOME,INTERNET:danielhuesken@gmail.com
+EMAIL;CHARSET=UTF-8;TYPE=WORK,INTERNET:info@huesken.it
+EMAIL;CHARSET=UTF-8;TYPE=WORK,INTERNET:info@makler-huesken.de
+ADR;CHARSET=UTF-8;TYPE=WORK:;;Konrad-Adenauer-Ring 104;Rheine;NRW;48429;Germany
+URL;CHARSET=UTF-8:https://me.danielhuesken.de
+URL;TYPE=WORK;CHARSET=UTF-8:https://huesken.it
+URL;TYPE=WORK;CHARSET=UTF-8:https://makler-huesken.de
+URL;CHARSET=UTF-8:https://danielhuesken.de
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/danielhuesken
+X-SOCIALPROFILE;TYPE=github:https://github.com/danielhuesken
+X-SOCIALPROFILE;TYPE=mastodon:https://troet.cafe/@danielhuesken
+X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/danielhuesken/
+REV:2026-12-13T10:00:00Z
+END:VCARD

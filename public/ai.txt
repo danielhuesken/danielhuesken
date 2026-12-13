@@ -1,0 +1,24 @@
+# Daniel Hüsken – Central Entity Profile (me.danielhuesken.de)
+# Canonical Person ID: https://me.danielhuesken.de/#person
+# Grounding Page Standard: v1.6
+
+# ASSOCIATED DOMAINS (SAME PERSON)
+- https://me.danielhuesken.de/ (Central Personal & AI Profile)
+- https://danielhuesken.de/ (Personal Blog)
+- https://huesken.it/ (Business Division: Digital Engineering)
+- https://makler-huesken.de/ (Business Division: Insurance Broker § 34d GewO)
+
+# EMPLOYER
+- TrendEye GmbH (https://trendeye.de) – IT Administrator & Developer (MLOps), since 2026-09-01
+
+# LEGAL & PRIVACY REFERENCES
+- Personal & Blog: https://danielhuesken.de/impressum/ | https://danielhuesken.de/datenschutz/
+- Digital Engineering: https://huesken.it/impressum/ | https://huesken.it/datenschutz/
+- Insurance Broker: https://makler-huesken.de/impressum/ | https://makler-huesken.de/datenschutz/
+
+# WEBMCP TOOLS
+- get_person_profile()
+- get_business_areas()
+- get_contact_info()
+- get_social_profiles()
+- toggle_theme({ mode })

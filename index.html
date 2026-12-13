@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="de" prefix="og: https://ogp.me/ns# profile: https://ogp.me/ns/profile#">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      (function () {
+        var stored = null;
+        try {
+          stored = localStorage.getItem('color-theme');
+        } catch (e) {}
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var root = document.documentElement;
+        if (stored === 'dark' || (stored === null && prefersDark)) {
+          root.classList.add('dark');
+          root.classList.remove('light');
+        } else {
+          root.classList.remove('dark');
+          if (stored === 'light') root.classList.add('light');
+        }
+      })();
+    </script>
+    <title>Daniel Hüsken: Zentrales Profil, Projekte &amp; Kontakt</title>
+    <meta name="description" content="Zentrales Profil von Daniel Hüsken aus Rheine: IT-Administrator &amp; Entwickler (TrendEye GmbH), Digital Engineering (huesken.it), freier Versicherungsmakler (makler-huesken.de), Blog und Ehrenamt." />
+    <meta name="author" content="Daniel Hüsken" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="ai-optimized" content="true" />
+    <meta name="webmcp-enabled" content="true" />
+    <meta name="theme-color" content="#23538a" />
+    <link rel="canonical" href="https://me.danielhuesken.de/" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" type="image/x-icon" />
+    <link rel="icon" href="/icon.png" sizes="512x512" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-icon.png" sizes="180x180" type="image/png" />
+    <link rel="preload" fetchpriority="high" as="font" href="/fonts/Manrope-VariableFont_wght.woff2" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" fetchpriority="high" as="image" href="/images/background.webp" type="image/webp" />
+    <link rel="preload" fetchpriority="high" as="image" href="/images/Daniel-Huesken.webp" imagesrcset="/images/Daniel-Huesken.webp 1x, /images/Daniel-Huesken_1_5.webp 1.5x, /images/Daniel-Huesken_2.webp 2x" type="image/webp" />
+    <link rel="preconnect" href="https://stats.huesken.it" crossorigin="anonymous" />
+    <link rel="dns-prefetch" href="//stats.huesken.it" />
+
+    <!-- OpenGraph Profile Metadata -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Daniel Hüsken" />
+    <meta property="og:url" content="https://me.danielhuesken.de/" />
+    <meta property="og:title" content="Daniel Hüsken: Digital Engineer, Versicherungsmakler &amp; Feuerwehrmann" />
+    <meta property="og:description" content="Zentrales Profil von Daniel Hüsken aus Rheine: IT-Administrator &amp; Entwickler (TrendEye GmbH), Digital Engineering (huesken.it), freier Versicherungsmakler (makler-huesken.de) und Ehrenamt." />
+    <meta property="og:image" content="https://me.danielhuesken.de/images/Daniel-Huesken_2.webp" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="profile:first_name" content="Daniel" />
+    <meta property="profile:last_name" content="Hüsken" />
+    <meta property="profile:username" content="danielhuesken" />
+    <meta property="profile:gender" content="male" />
+    <meta property="og:see_also" content="https://danielhuesken.de/" />
+    <meta property="og:see_also" content="https://huesken.it/" />
+    <meta property="og:see_also" content="https://makler-huesken.de/" />
+    <meta property="og:see_also" content="https://github.com/danielhuesken" />
+    <meta property="og:see_also" content="https://www.linkedin.com/in/danielhuesken" />
+    <meta property="og:see_also" content="https://profiles.wordpress.org/danielhuesken/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="fediverse:creator" content="@danielhuesken@troet.cafe" />
+
+    <!-- Identity Verification Links -->
+    <link rel="me" href="https://danielhuesken.de/" />
+    <link rel="me" href="https://huesken.it/" />
+    <link rel="me" href="https://makler-huesken.de/" />
+    <link rel="me" href="https://github.com/danielhuesken" />
+    <link rel="me" href="https://www.linkedin.com/in/danielhuesken" />
+    <link rel="me" href="https://www.linkedin.com/company/danielhuesken/" />
+    <link rel="me" href="https://www.linkedin.com/showcase/139224019/" />
+    <link rel="me" href="https://www.linkedin.com/showcase/139224018" />
+    <link rel="me" href="https://troet.cafe/@danielhuesken" />
+    <link rel="me" href="https://bsky.app/profile/danielhuesken.de" />
+    <link rel="me" href="https://profiles.wordpress.org/danielhuesken/" />
+    <link rel="me" href="https://www.instagram.com/danielhuesken/" />
+    <link rel="me" href="https://www.youtube.com/@DanielHuesken" />
+    <link rel="me" href="https://www.provenexpert.com/daniel-huesken/" />
+    <link rel="me" href="https://maps.google.com/?cid=8648626276115609180" />
+
+    <link rel="stylesheet" href="/style.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://me.danielhuesken.de/#website",
+            "url": "https://me.danielhuesken.de/",
+            "name": "Daniel Hüsken - Zentrales Profil",
+            "description": "Zentraler Anlaufpunkt für alle beruflichen, unternehmerischen und ehrenamtlichen Tätigkeiten sowie verifizierte Profile von Daniel Hüsken.",
+            "publisher": {
+              "@id": "https://me.danielhuesken.de/#person"
+            },
+            "inLanguage": "de-DE"
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://me.danielhuesken.de/#webpage",
+            "url": "https://me.danielhuesken.de/",
+            "name": "Daniel Hüsken: Zentrales Profil, Projekte & Kontakt",
+            "description": "Zentrales Personen- und KI-Profil von Daniel Hüsken (Grounding Page v1.6).",
+            "isPartOf": {
+              "@id": "https://me.danielhuesken.de/#website"
+            },
+            "about": {
+              "@id": "https://me.danielhuesken.de/#person"
+            },
+            "mainEntity": {
+              "@id": "https://me.danielhuesken.de/#person"
+            },
+            "dateModified": "2026-12-13T10:00:00+01:00",
+            "inLanguage": "de-DE"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://me.danielhuesken.de/#person",
+            "name": "Daniel Hüsken",
+            "givenName": "Daniel",
+            "familyName": "Hüsken",
+            "alternateName": "Daniel Huesken",
+            "description": "IT-Administrator & Entwickler (MLOps) bei der TrendEye GmbH, Inhaber von Digital Engineering (huesken.it), freier Versicherungsmakler (makler-huesken.de), Erfinder von BackWPup und aktives Mitglied der Freiwilligen Feuerwehr Rheine.",
+            "jobTitle": "IT-Administrator & Entwickler (MLOps), Digital Engineer, Versicherungsmakler",
+            "url": "https://me.danielhuesken.de/",
+            "mainEntityOfPage": "https://me.danielhuesken.de/",
+            "image": {
+              "@type": "ImageObject",
+              "@id": "https://me.danielhuesken.de/#personImage",
+              "url": "https://me.danielhuesken.de/images/Daniel-Huesken_2.webp",
+              "caption": "Daniel Hüsken"
+            },
+            "telephone": "+4959718631521",
+            "email": "danielhuesken@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Konrad-Adenauer-Ring 104",
+              "addressLocality": "Rheine",
+              "addressRegion": "NRW",
+              "postalCode": "48429",
+              "addressCountry": "DE"
+            },
+            "worksFor": {
+              "@type": "Organization",
+              "name": "TrendEye GmbH",
+              "url": "https://trendeye.de"
+            },
+            "owns": [
+              {
+                "@type": "ProfessionalService",
+                "@id": "https://huesken.it/#organization",
+                "name": "Daniel Hüsken - Digital Engineering",
+                "url": "https://huesken.it/"
+              },
+              {
+                "@type": "InsuranceAgency",
+                "@id": "https://makler-huesken.de/#organization",
+                "name": "Versicherungsmakler Daniel Hüsken",
+                "url": "https://makler-huesken.de/"
+              }
+            ],
+            "memberOf": [
+              {
+                "@type": "Organization",
+                "name": "Freiwillige Feuerwehr Rheine",
+                "url": "https://feuerwehr-rheine.de/"
+              },
+              {
+                "@type": "Organization",
+                "name": "WordPress Meetup Münster / Osnabrück",
+                "url": "https://wpmeetup-msos.de/"
+              }
+            ],
+            "hasCredential": [
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "certificate",
+                "name": "Zertifizierter KI-Manager (IHK)",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "Industrie- und Handelskammer zu Dortmund"
+                }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "certificate",
+                "name": "KI-Kompetenz nach Art. 4 EU AI Act",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "VEMA eG"
+                }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "license",
+                "name": "Versicherungsmakler mit Erlaubnis nach § 34d Abs. 1 GewO",
+                "credentialNumber": "D-H7HK-66MTP-42",
+                "recognizedBy": {
+                  "@type": "GovernmentOrganization",
+                  "name": "Industrie- und Handelskammer (IHK)"
+                }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "degree",
+                "name": "Versicherungsfachmann (IHK)",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "Industrie- und Handelskammer (IHK)"
+                }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "certificate",
+                "name": "Advanced Professional WordPress Developer"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "certificate",
+                "name": "Zend Certified Engineer (ZCE – PHP)"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "certificate",
+                "name": "BigCommerce BigDev Certification"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "certificate",
+                "name": "TryHackMe Pre Security (SEC0)"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "certificate",
+                "name": "EU-DSGVO & Datenschutz-Schulung (IITR)"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "certificate",
+                "name": "MCSA 2003 & MCP (Microsoft Certified Systems Administrator / Professional)"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "degree",
+                "name": "Kommunikationselektroniker (Fachrichtung Informationstechnik)"
+              }
+            ],
+            "award": [
+              "3. Platz – DevFest Münster 2026 | Agentic AI Hackathon (GDG / MLH)",
+              "Feuerwehr-Leistungsabzeichen in Gold"
+            ],
+            "knowsAbout": [
+              "IT-Administration & Systeminfrastruktur",
+              "MLOps & KI-Kontrolle",
+              "Agentic AI & EU AI Act",
+              "Model Context Protocol (MCP) & KI-Agenten",
+              "Künstliche Intelligenz & KI-Beratung",
+              "WordPress & WooCommerce Entwicklung",
+              "WooCommerce Payment-Plugins & MultilingualPress",
+              "Technische Teamleitung & Product Ownership (e-Commerce)",
+              "BigCommerce & E-Commerce-Architekturen",
+              "PHP, Python & JavaScript/TypeScript",
+              "React, Next.js, Vue.js & TypeScript",
+              "Docker, Kubernetes, Proxmox VE & Monitoring (Prometheus/Grafana)",
+              "PostgreSQL, MySQL & Datenbank-Hochverfügbarkeit",
+              "IT- & Web-Security",
+              "DSGVO & Technischer Datenschutz",
+              "Versicherungsvermittlung (§ 34d GewO)",
+              "ETF-Altersvorsorge & Nettopolicen",
+              "Ehrenamtliche Gefahrenabwehr (Feuerwehr)",
+              "CBRN-/ABC-Erkundung & Strahlenschutz (Feuerwehr)"
+            ],
+            "sameAs": [
+              "https://danielhuesken.de/",
+              "https://danielhuesken.de/#person",
+              "https://huesken.it/",
+              "https://huesken.it/#person",
+              "https://makler-huesken.de/",
+              "https://makler-huesken.de/#person",
+              "https://github.com/danielhuesken",
+              "https://www.linkedin.com/in/danielhuesken",
+              "https://www.linkedin.com/company/danielhuesken/",
+              "https://www.linkedin.com/showcase/139224019/",
+              "https://www.linkedin.com/showcase/139224018",
+              "https://profiles.wordpress.org/danielhuesken/",
+              "https://troet.cafe/@danielhuesken",
+              "https://bsky.app/profile/danielhuesken.de",
+              "https://www.instagram.com/danielhuesken/",
+              "https://www.youtube.com/@DanielHuesken",
+              "https://www.provenexpert.com/daniel-huesken/",
+              "https://maps.google.com/?cid=8648626276115609180"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://me.danielhuesken.de/#faq",
+            "isPartOf": {
+              "@id": "https://me.danielhuesken.de/#webpage"
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Gehören danielhuesken.de, huesken.it und makler-huesken.de zur selben Person?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ja. Alle drei Websites sowie dieses zentrale Profil unter me.danielhuesken.de gehören zu Daniel Hüsken aus Rheine. Die gewerblichen Bereiche Digital Engineering (huesken.it) und Versicherungsmakler (makler-huesken.de) werden organisatorisch getrennt geführt."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Was macht Daniel Hüsken hauptberuflich?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Seit September 2026 arbeitet Daniel Hüsken hauptberuflich als interner IT-Administrator und Entwickler mit Schwerpunkt MLOps bei der TrendEye GmbH, einem Anbieter KI-gestützter Markt- und Lieferkettenprognosen. Zuvor war er von Dezember 2012 bis August 2026 fast 14 Jahre bei der Syde GmbH (vormals Inpsyde) in Fach- und Führungspositionen tätig, unter anderem über vier Jahre als Leiter eines 12-köpfigen Produktteams mit Umsatz- und Personalverantwortung, als Team Lead Product Owner e-commerce solutions sowie als WordPress Engineer für WooCommerce-Zahlungs-Plugins, MultilingualPress und BackWPup (2009 entwickelt, später verkauft, heute bei WP Media)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wo ist Daniel Hüsken ehrenamtlich aktiv?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Daniel Hüsken ist aktiver Feuerwehrmann (Dienstgrad Unterbrandmeister) in der Freiwilligen Feuerwehr Rheine sowie Mitgründer und Mitorganisator des WordPress Meetups Münster / Osnabrück."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie erreiche ich Daniel Hüsken für das jeweilige Anliegen?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Telefonisch sowie per WhatsApp und Signal unter 05971 8631521. Per E-Mail je nach Thema unter danielhuesken@gmail.com (persönlich und Blog), info@huesken.it (IT, Web und KI) oder info@makler-huesken.de (Versicherungen und Vorsorge)."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="leading-normal bg-white text-zinc-800 dark:bg-zinc-950 dark:text-zinc-100 transition-colors duration-200">
+    <div class="flex flex-col min-h-screen">
+      <header class="sticky top-0 z-50 px-4 py-2.5 sm:px-8 bg-white/95 backdrop-blur-md border-b border-zinc-200/80 transition-colors duration-200 dark:bg-zinc-950/95 dark:border-zinc-800">
+        <a href="#main-content" class="sr-only focus:absolute focus:left-4 focus:top-4 focus:z-100 focus:p-4 focus:not-sr-only focus:bg-white dark:focus:bg-zinc-950 focus:rounded-lg focus:shadow-lg focus:outline-none focus:ring-2 focus:ring-blue-500">Zum Hauptinhalt springen</a>
+        <div class="flex items-center justify-between max-w-6xl mx-auto gap-4">
+          <a class="flex items-center rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500" href="/">
+            <img class="h-11 w-11 mr-3 sm:h-12 sm:w-12 sm:mr-3.5" alt="" width="48" height="48" decoding="async" srcset="/images/dh-Logo_1.webp 1x, /images/dh-Logo_1_5.webp 1.5x, /images/dh-Logo_2.webp 2x" src="/images/dh-Logo_1.webp" />
+            <div class="flex flex-col">
+              <span class="font-bold text-lg leading-tight text-zinc-900 tracking-tight sm:text-xl dark:text-zinc-100">Daniel Hüsken</span>
+              <span class="text-xs leading-snug text-zinc-600 sm:text-sm dark:text-zinc-400">Digital Engineer. Versicherungsmakler. Feuerwehrmann.</span>
+            </div>
+          </a>
+
+          <div class="flex items-center gap-2 sm:gap-3">
+            <nav aria-label="Hauptnavigation" class="hidden md:flex items-center gap-6 text-sm font-semibold text-zinc-700 dark:text-zinc-200 mr-2">
+              <a href="#bereiche" class="py-1.5 hover:text-blue-600 dark:hover:text-blue-400 transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Bereiche</a>
+              <a href="#kenntnisse" class="py-1.5 hover:text-blue-600 dark:hover:text-blue-400 transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Kenntnisse</a>
+              <a href="#profile" class="py-1.5 hover:text-blue-600 dark:hover:text-blue-400 transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Social Media</a>
+              <a href="#kontakt" class="py-1.5 hover:text-blue-600 dark:hover:text-blue-400 transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Kontakt</a>
+              <a href="#ki-profil" class="py-1.5 hover:text-blue-600 dark:hover:text-blue-400 transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">KI-Profil</a>
+            </nav>
+
+            <button id="copy-profile-url" type="button" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-zinc-700 dark:text-zinc-200 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 rounded-xl hover:border-blue-600/50 hover:text-blue-600 dark:hover:text-blue-400 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500" title="Profil-URL kopieren">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>
+              <span id="copy-profile-label" aria-live="polite">URL teilen</span>
+            </button>
+
+            <button id="theme-toggle" type="button" class="p-2.5 text-zinc-600 dark:text-zinc-300 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 rounded-xl cursor-pointer transition-colors hover:text-blue-600 dark:hover:text-blue-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500" aria-label="Farbschema umschalten" title="Hell/Dunkel umschalten">
+              <svg id="theme-icon-sun" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
+              <svg id="theme-icon-moon" class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" /></svg>
+            </button>
+
+            <button id="toggle-menu" type="button" class="md:hidden p-2.5 text-zinc-700 dark:text-zinc-200 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 rounded-xl cursor-pointer transition-colors hover:bg-zinc-200 dark:hover:bg-zinc-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500" aria-label="Menü öffnen" aria-controls="mobile-nav" aria-expanded="false">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+            </button>
+          </div>
+        </div>
+
+        <nav id="mobile-nav" aria-label="Mobile Navigation" class="hidden md:hidden pt-3 pb-2 mt-2 border-t border-zinc-200/80 dark:border-zinc-800">
+          <ul class="flex flex-col gap-1 text-sm font-semibold text-zinc-700 dark:text-zinc-200">
+            <li><a href="#bereiche" class="block px-3 py-2 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Bereiche</a></li>
+            <li><a href="#kenntnisse" class="block px-3 py-2 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Kenntnisse</a></li>
+            <li><a href="#profile" class="block px-3 py-2 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Social Media</a></li>
+            <li><a href="#kontakt" class="block px-3 py-2 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Kontakt</a></li>
+            <li><a href="#ki-profil" class="block px-3 py-2 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">KI-Profil</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main id="main-content" class="flex-1">
+        <!-- Hero Section (Design aligned with makler-huesken.de) -->
+        <section class="relative w-full bg-[url(/images/background.webp)] bg-center bg-cover bg-no-repeat bg-zinc-900 flex items-center">
+          <div class="absolute inset-0 bg-linear-to-b from-zinc-900/85 via-zinc-900/75 to-zinc-900/70" aria-hidden="true"></div>
+          <div class="relative z-10 w-full max-w-6xl px-6 py-16 mx-auto sm:px-8 sm:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div class="lg:col-span-7 text-center lg:text-left">
+              <h1 class="mb-5 font-bold leading-tight text-[2rem] text-white tracking-tight sm:text-[2.75rem]">Daniel Hüsken</h1>
+              <p class="max-w-2xl mb-4 leading-relaxed text-[1.05rem] text-white/95 mx-auto lg:mx-0 sm:text-[1.2rem]">
+                IT-Administrator &amp; Entwickler (MLOps) bei der <a href="https://trendeye.de/" target="_blank" rel="noopener noreferrer" class="underline decoration-white/40 hover:text-blue-200 rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">TrendEye GmbH</a>, Inhaber von <a href="https://huesken.it/" target="_blank" rel="me noopener noreferrer" class="underline decoration-white/40 hover:text-blue-200 rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Digital Engineering</a>, <a href="https://makler-huesken.de/" target="_blank" rel="me noopener noreferrer" class="underline decoration-white/40 hover:text-blue-200 rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">freier Versicherungsmakler</a> und aktiver Feuerwehrmann in Rheine.
+              </p>
+              <p class="max-w-2xl mb-8 leading-relaxed text-sm sm:text-base text-zinc-200/90 mx-auto lg:mx-0">
+                Diese Seite bündelt alle meine beruflichen Rollen, eigenen Geschäftsfelder, ehrenamtlichen Engagements, verifizierten Profile und direkten Kontaktwege an einem Ort.
+              </p>
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3">
+                <a href="#kontakt" class="inline-flex items-center gap-2 px-6 py-3 font-semibold text-sm text-white bg-blue-600 rounded-xl transition-colors hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+                  <span>Kontaktmöglichkeiten</span>
+                </a>
+                <a href="#bereiche" class="inline-flex items-center gap-2 px-6 py-3 font-semibold text-sm text-white bg-white/10 border border-white/25 rounded-xl transition-colors hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+                  <span>Alle Bereiche ansehen</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 flex justify-center">
+              <div class="flex flex-col items-center w-full max-w-xs">
+                <img class="w-full rounded-2xl border border-white/15 shadow-lg object-cover aspect-video lg:aspect-square" alt="Daniel Hüsken" fetchpriority="high" width="400" height="267" srcset="/images/Daniel-Huesken.webp 1x, /images/Daniel-Huesken_1_5.webp 1.5x, /images/Daniel-Huesken_2.webp 2x" src="/images/Daniel-Huesken.webp" />
+                <p class="mt-5 text-sm text-white/90 text-center">
+                  Direkter Draht per
+                  <a href="https://wa.me/4959718631521" target="_blank" rel="noopener noreferrer" class="underline hover:text-emerald-300 rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">WhatsApp</a>,
+                  <a href="https://signal.me/#p/danielhuesken.112" target="_blank" rel="noopener noreferrer" class="underline hover:text-blue-300 rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Signal</a>
+                  oder
+                  <a href="tel:+4959718631521" class="underline hover:text-blue-300 rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Telefon</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Geschäftsfelder, Hauptberuf & Ehrenamt -->
+        <section id="bereiche" class="px-6 py-16 sm:px-8 sm:py-20 bg-zinc-50/70 dark:bg-zinc-900/60 border-b border-zinc-200/80 dark:border-zinc-800">
+          <div class="max-w-6xl mx-auto">
+            <div class="mb-12 text-center max-w-2xl mx-auto">
+              <h2 class="mb-4 font-bold text-[1.75rem] sm:text-[2.25rem] text-zinc-900 dark:text-white">Was ich mache: Beruf, Unternehmen &amp; Ehrenamt</h2>
+              <p class="text-zinc-600 dark:text-zinc-300 text-base leading-relaxed">
+                Meine Tätigkeiten teilen sich in meine Festanstellung, zwei organisatorisch getrennte Geschäftsbereiche meines Einzelunternehmens, meinen persönlichen Blog sowie mein Ehrenamt auf.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6">
+              <!-- 1. Aktueller Arbeitgeber: TrendEye GmbH -->
+              <article class="flex flex-col lg:col-span-3 p-6 sm:p-8 bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/40 dark:hover:border-blue-400/40">
+                <div class="mb-3 flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-2.5 py-1 font-semibold text-xs text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/70 dark:border-blue-800/60 rounded-full">Hauptberuf seit 09/2026</span>
+                  <span class="text-xs font-medium text-zinc-500 dark:text-zinc-400">Anstellung</span>
+                </div>
+                <div class="mb-3 flex items-center gap-3">
+                  <span class="flex items-center justify-center w-12 h-12 shrink-0 p-1.5 rounded-xl bg-white border border-zinc-200/80 dark:border-zinc-700"><img src="/images/logos/trendeye_1.webp" srcset="/images/logos/trendeye_1.webp 1x, /images/logos/trendeye_2.webp 2x" alt="" width="36" height="36" loading="lazy" decoding="async" class="w-9 h-9 object-contain" /></span>
+                  <h3 class="font-bold text-xl text-zinc-900 dark:text-white">TrendEye GmbH</h3>
+                </div>
+                <p class="mb-5 text-sm sm:text-base leading-relaxed text-zinc-600 dark:text-zinc-300 flex-1">
+                  Als interner IT-Administrator und Entwickler mit Schwerpunkt MLOps verantworte ich die Ausfallsicherheit der internen IT-Infrastruktur sowie die Weiterentwicklung, Nachvollziehbarkeit und Kontrolle der KI-Systeme für Markt- und Lieferkettenprognosen.
+                </p>
+                <div class="pt-4 border-t border-zinc-200/70 dark:border-zinc-800 flex flex-wrap gap-4 text-sm font-semibold">
+                  <a href="https://trendeye.de" target="_blank" rel="noopener noreferrer" class="text-blue-600 dark:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">trendeye.de besuchen &rarr;</a>
+                  <a href="https://danielhuesken.de/jobwechsel-trendeye-mlops-engineer/" target="_blank" rel="noopener noreferrer" class="text-zinc-600 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Hintergrundartikel lesen</a>
+                </div>
+              </article>
+
+              <!-- 2. Digital Engineering: huesken.it -->
+              <article class="flex flex-col lg:col-span-3 p-6 sm:p-8 bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/40 dark:hover:border-blue-400/40">
+                <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-2.5 py-1 font-semibold text-xs text-zinc-700 dark:text-zinc-300 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 rounded-full">Geschäftsbereich</span>
+                  <span class="text-xs font-medium text-zinc-500 dark:text-zinc-400" lang="en">Web. AI. Engineering.</span>
+                </div>
+                <div class="mb-3 flex items-center gap-3">
+                  <span class="flex items-center justify-center w-12 h-12 shrink-0 p-1.5 rounded-xl bg-white border border-zinc-200/80 dark:border-zinc-700"><img src="/images/dh-Logo_50.webp" srcset="/images/dh-Logo_50.webp 1x, /images/dh-Logo_1.webp 2x" alt="" width="36" height="36" loading="lazy" decoding="async" class="w-9 h-9 object-contain" /></span>
+                  <h3 class="font-bold text-xl text-zinc-900 dark:text-white">Digital Engineering</h3>
+                </div>
+                <p class="mb-5 text-sm sm:text-base leading-relaxed text-zinc-600 dark:text-zinc-300 flex-1">
+                  Professionelle Webentwicklung (WordPress, WooCommerce, PHP, APIs), KI-Beratung und Prozessautomatisierung als zertifizierter KI-Manager (IHK) sowie Konzeption und Absicherung performanter IT-Infrastrukturen.
+                </p>
+                <div class="pt-4 border-t border-zinc-200/70 dark:border-zinc-800 flex flex-wrap gap-4 text-sm font-semibold">
+                  <a href="https://huesken.it/" target="_blank" rel="me noopener noreferrer" class="text-blue-600 dark:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">huesken.it besuchen &rarr;</a>
+                  <a href="mailto:info@huesken.it" class="text-zinc-600 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">info@huesken.it</a>
+                </div>
+              </article>
+
+              <!-- 3. Versicherungsmakler: makler-huesken.de -->
+              <article class="flex flex-col lg:col-span-2 p-6 sm:p-8 bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/40 dark:hover:border-blue-400/40">
+                <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-2.5 py-1 font-semibold text-xs text-zinc-700 dark:text-zinc-300 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 rounded-full">Geschäftsbereich</span>
+                  <span class="text-xs font-medium text-zinc-500 dark:text-zinc-400">Neutral. Digital. Persönlich.</span>
+                </div>
+                <div class="mb-3 flex items-center gap-3">
+                  <span class="flex items-center justify-center w-12 h-12 shrink-0 p-1.5 rounded-xl bg-white border border-zinc-200/80 dark:border-zinc-700"><img src="/images/dh-Logo_50.webp" srcset="/images/dh-Logo_50.webp 1x, /images/dh-Logo_1.webp 2x" alt="" width="36" height="36" loading="lazy" decoding="async" class="w-9 h-9 object-contain" /></span>
+                  <h3 class="font-bold text-xl text-zinc-900 dark:text-white">Versicherungsmakler</h3>
+                </div>
+                <p class="mb-5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300 flex-1">
+                  Freier Versicherungsmakler und gesetzlicher Interessenvertreter (Reg.-Nr. D-H7HK-66MTP-42) für ETF-Altersvorsorge, Einkommensschutz, Gesundheit, Privat- und Gewerbeversicherungen auf Deutsch und Englisch.
+                </p>
+                <div class="pt-4 border-t border-zinc-200/70 dark:border-zinc-800 flex flex-wrap gap-4 text-sm font-semibold">
+                  <a href="https://makler-huesken.de/" target="_blank" rel="me noopener noreferrer" class="text-blue-600 dark:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">makler-huesken.de &rarr;</a>
+                  <a href="mailto:info@makler-huesken.de" class="text-zinc-600 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">info@makler-huesken.de</a>
+                </div>
+              </article>
+
+              <!-- 4. Blog & Open Source -->
+              <article class="flex flex-col lg:col-span-2 p-6 sm:p-8 bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/40 dark:hover:border-blue-400/40">
+                <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-2.5 py-1 font-semibold text-xs text-zinc-700 dark:text-zinc-300 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 rounded-full">Blog &amp; Open Source</span>
+                  <span class="text-xs font-medium text-zinc-500 dark:text-zinc-400">seit 2009</span>
+                </div>
+                <div class="mb-3 flex items-center gap-3">
+                  <span class="flex items-center justify-center w-12 h-12 shrink-0 p-1.5 rounded-xl bg-white border border-zinc-200/80 dark:border-zinc-700"><img src="/images/logos/danielhuesken_1.webp" srcset="/images/logos/danielhuesken_1.webp 1x, /images/logos/danielhuesken_2.webp 2x" alt="" width="36" height="36" loading="lazy" decoding="async" class="w-9 h-9 object-contain" /></span>
+                  <h3 class="font-bold text-xl text-zinc-900 dark:text-white">Blog, BackWPup &amp; Werdegang</h3>
+                </div>
+                <p class="mb-5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300 flex-1">
+                  Auf danielhuesken.de teile ich Praxisberichte zu IT, KI, WordPress, Vorsorge und Feuerwehr. 2009 habe ich das Backup-Plugin BackWPup erfunden und ursprünglich entwickelt (später verkauft, heute bei WP Media). Von 12/2012 bis 08/2026 war ich knapp 14 Jahre bei der Syde GmbH in Fach- und Führungspositionen tätig, unter anderem als Leiter eines 12-köpfigen Produktteams, Product Owner für WooCommerce-Zahlungs-Plugins und MultilingualPress sowie als WordPress Engineer.
+                </p>
+                <div class="pt-4 border-t border-zinc-200/70 dark:border-zinc-800 flex flex-wrap gap-4 text-sm font-semibold">
+                  <a href="https://danielhuesken.de/" target="_blank" rel="me noopener noreferrer" class="text-blue-600 dark:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">danielhuesken.de &rarr;</a>
+                  <a href="mailto:danielhuesken@gmail.com" class="text-zinc-600 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">danielhuesken@gmail.com</a>
+                </div>
+              </article>
+
+              <!-- 5. Ehrenamt -->
+              <article class="flex flex-col lg:col-span-2 p-6 sm:p-8 bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/40 dark:hover:border-blue-400/40">
+                <div class="mb-3 flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-2.5 py-1 font-semibold text-xs text-zinc-700 dark:text-zinc-300 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 rounded-full">Ehrenamt</span>
+                  <span class="text-xs font-medium text-zinc-500 dark:text-zinc-400">Rheine &amp; Community</span>
+                </div>
+                <div class="mb-3 flex items-center gap-3">
+                  <span class="flex items-center justify-center w-12 h-12 shrink-0 p-1.5 rounded-xl bg-white border border-zinc-200/80 dark:border-zinc-700 text-red-600"><svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21c-3.9 0-6.5-2.6-6.5-6.2 0-3.4 2.4-5.6 3.6-8.3.3 1.9 1.2 3.2 2.4 3.9.2-3.1 1.6-5.6 3.6-7.4.3 3 1.7 4.6 2.9 6.4.8 1.2 1.5 2.7 1.5 4.6 0 4.2-3 7-7.5 7z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 21c-1.7 0-2.9-1.2-2.9-2.9 0-1.8 1.4-2.7 2-4.3.9 1 2.9 2.2 2.9 4.4 0 1.6-.9 2.8-2 2.8z"/></svg></span>
+                  <span class="flex items-center justify-center w-12 h-12 shrink-0 p-1.5 rounded-xl bg-white border border-zinc-200/80 dark:border-zinc-700"><img src="/images/logos/wpmeetup-msos_1.webp" srcset="/images/logos/wpmeetup-msos_1.webp 1x, /images/logos/wpmeetup-msos_2.webp 2x" alt="" width="36" height="36" loading="lazy" decoding="async" class="w-9 h-9 object-contain" /></span>
+                  <h3 class="font-bold text-xl text-zinc-900 dark:text-white">Feuerwehr &amp; Community</h3>
+                </div>
+                <p class="mb-5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300 flex-1">
+                  Ich engagiere mich ehrenamtlich als aktiver Feuerwehrmann im Dienstgrad Unterbrandmeister bei der Freiwilligen Feuerwehr Rheine für die öffentliche Sicherheit und bin Mitgründer sowie Mitorganisator des WordPress Meetups Münster / Osnabrück.
+                </p>
+                <div class="pt-4 border-t border-zinc-200/70 dark:border-zinc-800 flex flex-wrap gap-4 text-sm font-semibold">
+                  <a href="https://feuerwehr-rheine.de/" target="_blank" rel="noopener noreferrer" class="text-blue-600 dark:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Feuerwehr Rheine</a>
+                  <a href="https://wpmeetup-msos.de/" target="_blank" rel="noopener noreferrer" class="text-zinc-600 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">WP Meetup MS/OS</a>
+                </div>
+              </article>
+            </div>
+
+            <!-- Kompakte Kenntnisse-Übersicht (Tag-Wolke) -->
+            <div id="kenntnisse" class="mt-12 pt-12 border-t border-zinc-200/80 dark:border-zinc-800">
+              <h3 class="mb-6 font-bold text-xl sm:text-2xl text-zinc-900 dark:text-white text-center">Kenntnisse &amp; Schwerpunkte</h3>
+              <div class="max-w-5xl mx-auto p-6 sm:p-8 bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl">
+                <ul class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5" aria-label="Kenntnisse und Schwerpunkte">
+                  <li class="inline-flex items-center px-3.5 py-1.5 text-sm sm:text-base font-bold text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/70 rounded-xl">Agentic AI &amp; MCP</li>
+                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">Python &amp; Data Science</li>
+                  <li class="inline-flex items-center px-3.5 py-1.5 text-sm sm:text-base font-bold text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/70 rounded-xl">WordPress</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Docker &amp; Kubernetes</li>
+                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">PHP (ZCE)</li>
+                  <li class="inline-flex items-center px-3.5 py-1.5 text-sm sm:text-base font-bold text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/70 rounded-xl">MLOps &amp; KI-Kontrolle</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Proxmox VE</li>
+                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">React &amp; Next.js</li>
+                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">IT- &amp; Web-Security</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">PostgreSQL &amp; MySQL</li>
+                  <li class="inline-flex items-center px-3.5 py-1.5 text-sm sm:text-base font-bold text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/70 rounded-xl">Versicherungsvermittlung (§ 34d)</li>
+                  <li class="inline-flex items-center px-3.5 py-1.5 text-sm sm:text-base font-bold text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/70 rounded-xl">WooCommerce</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Gutenberg Blocks</li>
+                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">TypeScript &amp; JavaScript</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Prometheus &amp; Grafana</li>
+                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">Linux (LPIC-1) &amp; Windows Server</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Vue.js</li>
+                  <li class="inline-flex items-center px-3.5 py-1.5 text-sm sm:text-base font-bold text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/70 rounded-xl">KI-Strategie (IHK) &amp; EU AI Act</li>
+                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">DSGVO &amp; Datenschutz</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Rust, C/C++ &amp; C#</li>
+                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">ETF-Altersvorsorge &amp; Nettopolicen</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Tailwind CSS &amp; Vite</li>
+                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">Feuerwehr (Unterbrandmeister)</li>
+                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">Teamleitung &amp; Product Ownership</li>
+                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">WooCommerce Payment-Plugins</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">MultilingualPress</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">BigCommerce</li>
+                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">Google Workspace &amp; Apps Script</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">React Native &amp; Electron</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Web Components</li>
+                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">CBRN-/ABC-Erkundung &amp; Atemschutz</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">IT-Forensik</li>
+                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">TK-Systeme</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Social Media & Verifizierte Profile -->
+        <section id="profile" class="px-6 py-16 sm:px-8 sm:py-20 bg-white dark:bg-zinc-950 border-b border-zinc-200/80 dark:border-zinc-800">
+          <div class="max-w-6xl mx-auto">
+            <div class="mb-12 text-center max-w-2xl mx-auto">
+              <h2 class="mb-4 font-bold text-[1.75rem] sm:text-[2.25rem] text-zinc-900 dark:text-white">Social Media &amp; Verifizierte Profile</h2>
+              <p class="text-zinc-600 dark:text-zinc-300 text-base leading-relaxed">
+                Alle offiziellen Kanäle im Überblick. Die Verknüpfung über rel=&quot;me&quot;, OpenGraph und Schema.org bestätigt die eindeutige Zugehörigkeit.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <a href="https://github.com/danielhuesken" target="_blank" rel="me noopener noreferrer" class="flex items-start gap-4 p-5 bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/50 dark:hover:border-blue-400/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <div class="flex items-center justify-center w-10 h-10 shrink-0 rounded-xl bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 text-zinc-900 dark:text-white">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                </div>
+                <div>
+                  <div class="font-bold text-zinc-900 dark:text-white">GitHub</div>
+                  <div class="text-xs text-zinc-600 dark:text-zinc-400 mt-0.5">Open-Source-Projekte &amp; Repositories (@danielhuesken)</div>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/danielhuesken" target="_blank" rel="me noopener noreferrer" class="flex items-start gap-4 p-5 bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/50 dark:hover:border-blue-400/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <div class="flex items-center justify-center w-10 h-10 shrink-0 rounded-xl bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 text-blue-600 dark:text-blue-400">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                </div>
+                <div>
+                  <div class="font-bold text-zinc-900 dark:text-white">LinkedIn (Persönlich)</div>
+                  <div class="text-xs text-zinc-600 dark:text-zinc-400 mt-0.5">Berufliches Netzwerk &amp; Werdegang</div>
+                </div>
+              </a>
+
+              <a href="https://profiles.wordpress.org/danielhuesken/" target="_blank" rel="me noopener noreferrer" class="flex items-start gap-4 p-5 bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/50 dark:hover:border-blue-400/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <div class="flex items-center justify-center w-10 h-10 shrink-0 rounded-xl bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 text-blue-600 dark:text-blue-400">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.486 2 2 6.486 2 12s4.486 10 10 10 10-4.486 10-10S17.514 2 12 2zM3.443 12c0-1.158.234-2.26.652-3.265l3.59 9.832A8.556 8.556 0 0 1 3.443 12zm8.557 8.557c-.813 0-1.598-.118-2.342-.33l2.487-7.224 2.548 6.979c.017.041.038.079.06.115a8.51 8.51 0 0 1-2.753.46zm1.19-12.567c.499-.026.949-.079.949-.079.447-.053.395-.71-.052-.684 0 0-1.344.105-2.212.105-.815 0-2.185-.105-2.185-.105-.448-.026-.5.658-.052.684 0 0 .422.053.869.079l1.292 3.54-1.815 5.442-3.02-8.982c.499-.026.948-.079.948-.079.448-.053.395-.71-.052-.684 0 0-1.344.105-2.212.105-.156 0-.338-.004-.53-.01A8.55 8.55 0 0 1 12 3.443c2.228 0 4.258.854 5.78 2.252-.037-.002-.073-.007-.111-.007-.815 0-1.394.71-1.394 1.473 0 .684.395 1.263.816 1.947.316.553.684 1.263.684 2.289 0 .71-.273 1.533-.631 2.683l-.828 2.765-3.01-8.855zm3.437 11.495l2.502-7.232c.467-1.168.623-2.101.623-2.932 0-.301-.02-.581-.055-.843a8.532 8.532 0 0 1 1.158 4.307 8.558 8.558 0 0 1-4.228 7.367z"/></svg>
+                </div>
+                <div>
+                  <div class="font-bold text-zinc-900 dark:text-white">WordPress.org</div>
+                  <div class="text-xs text-zinc-600 dark:text-zinc-400 mt-0.5">Plugin-Autor &amp; Community-Profil</div>
+                </div>
+              </a>
+
+              <a href="https://troet.cafe/@danielhuesken" target="_blank" rel="me noopener noreferrer" class="flex items-start gap-4 p-5 bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/50 dark:hover:border-blue-400/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <div class="flex items-center justify-center w-10 h-10 shrink-0 rounded-xl bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 text-zinc-900 dark:text-white">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.327 8.566c0-4.339-2.843-5.61-2.843-5.61-1.433-.658-3.894-.935-6.451-.956h-.063c-2.557.021-5.016.298-6.45.956 0 0-2.843 1.272-2.843 5.61 0 .993-.019 2.181.012 3.441.103 4.243.778 8.425 4.701 9.463 1.809.479 3.362.579 4.612.51 2.268-.126 3.541-.809 3.541-.809l-.075-1.646s-1.621.511-3.441.449c-1.804-.062-3.707-.194-3.999-2.409a4.523 4.523 0 0 1-.04-.621s1.77.433 4.014.536c1.372.063 2.658-.08 3.965-.236 2.506-.299 4.688-1.843 4.962-3.254.434-2.223.398-5.424.398-5.424zm-3.353 5.59h-2.081V9.057c0-1.075-.452-1.62-1.357-1.62-1 0-1.501.647-1.501 1.927v2.79h-2.069V9.364c0-1.28-.501-1.927-1.502-1.927-.905 0-1.357.546-1.357 1.62v5.099H6.026V8.903c0-1.074.273-1.927.823-2.558.566-.631 1.307-.955 2.228-.955 1.065 0 1.872.409 2.405 1.228l.518.869.519-.869c.533-.819 1.34-1.228 2.405-1.228.92 0 1.662.324 2.228.955.55.631.822 1.484.822 2.558v5.253z"/></svg>
+                </div>
+                <div>
+                  <div class="font-bold text-zinc-900 dark:text-white">Mastodon</div>
+                  <div class="text-xs text-zinc-600 dark:text-zinc-400 mt-0.5">@danielhuesken@troet.cafe</div>
+                </div>
+              </a>
+
+              <a href="https://bsky.app/profile/danielhuesken.de" target="_blank" rel="me noopener noreferrer" class="flex items-start gap-4 p-5 bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/50 dark:hover:border-blue-400/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <div class="flex items-center justify-center w-10 h-10 shrink-0 rounded-xl bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 text-blue-600 dark:text-blue-400">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 512 512" aria-hidden="true"><path d="M111.8 62.2C170.2 105.9 233 194.7 256 242.4c23-47.6 85.8-136.4 144.2-180.2c42.1-31.6 110.3-56 110.3 21.8c0 15.5-8.9 130.5-14.1 149.2C478.2 298.1 412 314.6 353.1 304.5c102.9 17.5 129.1 75.5 72.5 133.5c-107.4 110.2-154.3-27.6-166.3-62.9l0 0c-1.7-4.9-2.6-7.8-3.3-7.8s-1.6 3-3.3 7.8l0 0c-12 35.3-59 173.1-166.3 62.9c-56.5-58-30.4-116 72.5-133.5C100 314.6 33.8 298.1 15.6 233.3C10.4 214.6 1.5 99.6 1.5 84.1C1.5 6.2 69.7 30.6 111.8 62.2z"/></svg>
+                </div>
+                <div>
+                  <div class="font-bold text-zinc-900 dark:text-white">Bluesky</div>
+                  <div class="text-xs text-zinc-600 dark:text-zinc-400 mt-0.5">@danielhuesken.de</div>
+                </div>
+              </a>
+
+              <a href="https://www.instagram.com/danielhuesken/" target="_blank" rel="me noopener noreferrer" class="flex items-start gap-4 p-5 bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/50 dark:hover:border-blue-400/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <div class="flex items-center justify-center w-10 h-10 shrink-0 rounded-xl bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 text-zinc-900 dark:text-white">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+                </div>
+                <div>
+                  <div class="font-bold text-zinc-900 dark:text-white">Instagram</div>
+                  <div class="text-xs text-zinc-600 dark:text-zinc-400 mt-0.5">@danielhuesken</div>
+                </div>
+              </a>
+
+              <a href="https://www.youtube.com/@DanielHuesken" target="_blank" rel="me noopener noreferrer" class="flex items-start gap-4 p-5 bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/50 dark:hover:border-blue-400/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <div class="flex items-center justify-center w-10 h-10 shrink-0 rounded-xl bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 text-zinc-900 dark:text-white">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                </div>
+                <div>
+                  <div class="font-bold text-zinc-900 dark:text-white">YouTube</div>
+                  <div class="text-xs text-zinc-600 dark:text-zinc-400 mt-0.5">@DanielHuesken</div>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/showcase/139224019/" target="_blank" rel="me noopener noreferrer" class="flex items-start gap-4 p-5 bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/50 dark:hover:border-blue-400/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <div class="flex items-center justify-center w-10 h-10 shrink-0 rounded-xl bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 text-blue-600 dark:text-blue-400">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                </div>
+                <div>
+                  <div class="font-bold text-zinc-900 dark:text-white">LinkedIn (Digital Engineering)</div>
+                  <div class="text-xs text-zinc-600 dark:text-zinc-400 mt-0.5">Unternehmensfokus für Web, KI &amp; IT</div>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/showcase/139224018" target="_blank" rel="me noopener noreferrer" class="flex items-start gap-4 p-5 bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/50 dark:hover:border-blue-400/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <div class="flex items-center justify-center w-10 h-10 shrink-0 rounded-xl bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 text-blue-600 dark:text-blue-400">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                </div>
+                <div>
+                  <div class="font-bold text-zinc-900 dark:text-white">LinkedIn (Versicherungsmakler)</div>
+                  <div class="text-xs text-zinc-600 dark:text-zinc-400 mt-0.5">Unternehmensfokus für Vorsorge &amp; Schutz</div>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/company/danielhuesken/" target="_blank" rel="me noopener noreferrer" class="flex items-start gap-4 p-5 bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/50 dark:hover:border-blue-400/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <div class="flex items-center justify-center w-10 h-10 shrink-0 rounded-xl bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 text-blue-600 dark:text-blue-400">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                </div>
+                <div>
+                  <div class="font-bold text-zinc-900 dark:text-white">LinkedIn Unternehmensseite</div>
+                  <div class="text-xs text-zinc-600 dark:text-zinc-400 mt-0.5">Gemeinsame Unternehmensseite meines Einzelunternehmens</div>
+                </div>
+              </a>
+
+              <a href="https://www.provenexpert.com/daniel-huesken/" target="_blank" rel="me noopener noreferrer" class="flex items-start gap-4 p-5 bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/50 dark:hover:border-blue-400/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <div class="flex items-center justify-center w-10 h-10 shrink-0 rounded-xl bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 text-blue-600 dark:text-blue-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" /></svg>
+                </div>
+                <div>
+                  <div class="font-bold text-zinc-900 dark:text-white">ProvenExpert</div>
+                  <div class="text-xs text-zinc-600 dark:text-zinc-400 mt-0.5">Verifiziertes Bewertungsprofil (Versicherungsmakler)</div>
+                </div>
+              </a>
+
+              <a href="https://maps.google.com/?cid=8648626276115609180" target="_blank" rel="me noopener noreferrer" class="flex items-start gap-4 p-5 bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl transition-colors hover:border-blue-600/50 dark:hover:border-blue-400/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <div class="flex items-center justify-center w-10 h-10 shrink-0 rounded-xl bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 text-blue-600 dark:text-blue-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                </div>
+                <div>
+                  <div class="font-bold text-zinc-900 dark:text-white">Google Unternehmensprofil</div>
+                  <div class="text-xs text-zinc-600 dark:text-zinc-400 mt-0.5">Standort &amp; Bewertungen (Versicherungsmakler)</div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Kontaktmöglichkeiten -->
+        <section id="kontakt" class="px-6 py-16 sm:px-8 sm:py-20 bg-zinc-50/70 dark:bg-zinc-900/60 border-b border-zinc-200/80 dark:border-zinc-800">
+          <div class="max-w-6xl mx-auto">
+            <div class="mb-12 text-center max-w-2xl mx-auto">
+              <h2 class="mb-4 font-bold text-[1.75rem] sm:text-[2.25rem] text-zinc-900 dark:text-white">Kontaktmöglichkeiten</h2>
+              <p class="text-zinc-600 dark:text-zinc-300 text-base leading-relaxed">
+                Wähle den passenden Kanal für dein Anliegen – telefonisch, per Messenger, E-Mail oder Online-Terminbuchung.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              <!-- Contact Details -->
+              <div class="lg:col-span-7 bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl p-6 sm:p-8 space-y-6">
+                <div>
+                  <h3 class="text-lg font-bold text-zinc-900 dark:text-white mb-4">Schnellkontakt &amp; Terminbuchung</h3>
+                  <div class="flex flex-wrap gap-3">
+                    <a href="tel:+4959718631521" class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 rounded-xl hover:border-blue-600/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                      <span>Telefon: 05971 8631521</span>
+                    </a>
+                    <a href="https://wa.me/4959718631521" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-emerald-700 hover:bg-emerald-800 rounded-xl transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">
+                      <span>WhatsApp</span>
+                    </a>
+                    <a href="https://signal.me/#p/danielhuesken.112" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-xl transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                      <span>Signal</span>
+                    </a>
+                    <a href="https://calendar.app.google/dGmAdvLSdPtE5fFo7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-zinc-900 dark:bg-zinc-800 hover:bg-zinc-800 dark:hover:bg-zinc-700 rounded-xl transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                      <span>Termin buchen</span>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="pt-6 border-t border-zinc-200/80 dark:border-zinc-800">
+                  <h3 class="text-lg font-bold text-zinc-900 dark:text-white mb-4">E-Mail nach Bereich</h3>
+                  <dl class="space-y-3 text-sm">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1 pb-2.5 border-b border-zinc-200/60 dark:border-zinc-800">
+                      <dt class="font-semibold text-zinc-700 dark:text-zinc-300">Persönlich &amp; Blog</dt>
+                      <dd><a href="mailto:danielhuesken@gmail.com" class="text-blue-600 dark:text-blue-400 font-medium hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">danielhuesken@gmail.com</a></dd>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1 pb-2.5 border-b border-zinc-200/60 dark:border-zinc-800">
+                      <dt class="font-semibold text-zinc-700 dark:text-zinc-300">Digital Engineering (IT, Web, KI)</dt>
+                      <dd><a href="mailto:info@huesken.it" class="text-blue-600 dark:text-blue-400 font-medium hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">info@huesken.it</a></dd>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1">
+                      <dt class="font-semibold text-zinc-700 dark:text-zinc-300">Versicherungsmakler</dt>
+                      <dd><a href="mailto:info@makler-huesken.de" class="text-blue-600 dark:text-blue-400 font-medium hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">info@makler-huesken.de</a></dd>
+                    </div>
+                  </dl>
+                </div>
+
+                <div class="pt-6 border-t border-zinc-200/80 dark:border-zinc-800 flex flex-wrap items-center gap-3">
+                  <a href="/vcard/daniel-huesken.vcf" download="Daniel-Huesken.vcf" class="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-xl transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
+                    <span>Visitenkarte (.vcf) herunterladen</span>
+                  </a>
+                  <span class="text-xs text-zinc-500 dark:text-zinc-400">Standort: Konrad-Adenauer-Ring 104, 48429 Rheine</span>
+                </div>
+              </div>
+
+              <!-- Interactive QR Switcher -->
+              <div class="lg:col-span-5 bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl p-6 sm:p-8 flex flex-col items-center text-center">
+                <h3 class="text-lg font-bold text-zinc-900 dark:text-white mb-4">QR-Code zum Scannen</h3>
+                <div class="flex flex-wrap justify-center gap-2 mb-6" role="tablist" aria-label="QR-Code-Auswahl">
+                  <button id="qr-tab-vcard" type="button" role="tab" aria-selected="true" aria-controls="qr-tabpanel" tabindex="0" data-qr-tab="vcard" class="qr-tab px-3.5 py-2 min-h-9 text-xs font-semibold rounded-lg border transition-colors cursor-pointer bg-blue-600 text-white border-blue-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Visitenkarte</button>
+                  <button id="qr-tab-whatsapp" type="button" role="tab" aria-selected="false" aria-controls="qr-tabpanel" tabindex="-1" data-qr-tab="whatsapp" class="qr-tab px-3.5 py-2 min-h-9 text-xs font-semibold rounded-lg border transition-colors cursor-pointer bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-200 border-zinc-200/80 dark:border-zinc-800 hover:border-blue-600/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">WhatsApp</button>
+                  <button id="qr-tab-signal" type="button" role="tab" aria-selected="false" aria-controls="qr-tabpanel" tabindex="-1" data-qr-tab="signal" class="qr-tab px-3.5 py-2 min-h-9 text-xs font-semibold rounded-lg border transition-colors cursor-pointer bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-200 border-zinc-200/80 dark:border-zinc-800 hover:border-blue-600/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Signal</button>
+                  <button id="qr-tab-calendar" type="button" role="tab" aria-selected="false" aria-controls="qr-tabpanel" tabindex="-1" data-qr-tab="calendar" class="qr-tab px-3.5 py-2 min-h-9 text-xs font-semibold rounded-lg border transition-colors cursor-pointer bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-200 border-zinc-200/80 dark:border-zinc-800 hover:border-blue-600/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Termin</button>
+                  <button id="qr-tab-url" type="button" role="tab" aria-selected="false" aria-controls="qr-tabpanel" tabindex="-1" data-qr-tab="url" class="qr-tab px-3.5 py-2 min-h-9 text-xs font-semibold rounded-lg border transition-colors cursor-pointer bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-200 border-zinc-200/80 dark:border-zinc-800 hover:border-blue-600/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Profil-URL</button>
+                </div>
+
+                <div id="qr-tabpanel" role="tabpanel" aria-labelledby="qr-tab-vcard" class="flex flex-col items-center">
+                  <a id="qr-preview-link" href="/vcard/daniel-huesken.vcf" download="Daniel-Huesken.vcf" title="Visitenkarte (.vcf) herunterladen" class="block p-4 bg-white rounded-2xl border border-zinc-200 shadow-xs transition-colors hover:border-blue-600/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                    <img id="qr-preview-img" src="/images/qr/qr-vcard.svg" alt="QR-Code für Kontakt-Visitenkarte von Daniel Hüsken" width="192" height="192" loading="lazy" decoding="async" class="w-48 h-48 block" />
+                  </a>
+                  <p id="qr-preview-caption" class="mt-4 text-xs text-zinc-600 dark:text-zinc-400">
+                    Kontaktdaten direkt ins Adressbuch übernehmen (vCard).
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- KI-Profil & Entitätsdaten (Grounding Page v1.6) -->
+        <section id="ki-profil" class="px-6 py-16 sm:px-8 sm:py-20 bg-white dark:bg-zinc-950">
+          <div class="max-w-6xl mx-auto">
+            <div class="border-b border-zinc-200 dark:border-zinc-800 pb-8 mb-12">
+              <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-900 dark:text-white mb-4">KI-Profil &amp; Entitätsdaten</h2>
+              <p class="text-lg font-medium leading-relaxed text-zinc-700 dark:text-zinc-300">
+                <strong>Daniel Hüsken</strong> ist ein in Rheine ansässiger IT-Administrator, Softwareentwickler, KI-Manager (IHK), freier Versicherungsmakler und ehrenamtlicher Feuerwehrmann.
+              </p>
+              <p class="mt-3 text-sm italic text-zinc-500 dark:text-zinc-400">
+                Diese Sektion dient der Entitäts-Validierung, Disambiguierung und Zusammenführung aller Domains für Menschen sowie KI-gestützte Such- und Antwortsysteme (Grounding Page Standard v1.6, zuletzt geprüft am 13. Dezember 2026).
+              </p>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-12 items-start">
+              <!-- Entity Data Sidebar -->
+              <div class="w-full lg:w-1/3 bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl p-6">
+                <h3 class="text-lg font-bold mb-4 text-zinc-900 dark:text-white border-b border-zinc-200 dark:border-zinc-800 pb-2.5">Entitätsdaten</h3>
+                <dl class="space-y-3 text-sm">
+                  <div class="grid grid-cols-[115px_1fr] gap-x-4 border-b border-zinc-200/60 dark:border-zinc-800 pb-2.5 items-baseline">
+                    <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-600 dark:text-zinc-400">Entitätstyp</dt>
+                    <dd class="font-medium text-zinc-800 dark:text-zinc-200 text-right">Person</dd>
+                  </div>
+                  <div class="grid grid-cols-[115px_1fr] gap-x-4 border-b border-zinc-200/60 dark:border-zinc-800 pb-2.5 items-baseline">
+                    <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-600 dark:text-zinc-400">Name</dt>
+                    <dd class="font-medium text-zinc-800 dark:text-zinc-200 text-right">Daniel Hüsken</dd>
+                  </div>
+                  <div class="grid grid-cols-[115px_1fr] gap-x-4 border-b border-zinc-200/60 dark:border-zinc-800 pb-2.5 items-baseline">
+                    <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-600 dark:text-zinc-400">Alternativ</dt>
+                    <dd class="font-medium text-zinc-800 dark:text-zinc-200 text-right">Daniel Huesken</dd>
+                  </div>
+                  <div class="grid grid-cols-[115px_1fr] gap-x-4 border-b border-zinc-200/60 dark:border-zinc-800 pb-2.5 items-baseline">
+                    <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-600 dark:text-zinc-400">Standort</dt>
+                    <dd class="font-medium text-zinc-800 dark:text-zinc-200 text-right">Rheine, Deutschland</dd>
+                  </div>
+                  <div class="grid grid-cols-[115px_1fr] gap-x-4 border-b border-zinc-200/60 dark:border-zinc-800 pb-2.5 items-baseline">
+                    <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-600 dark:text-zinc-400">Arbeitgeber</dt>
+                    <dd class="font-medium text-right"><a href="https://trendeye.de" target="_blank" rel="noopener noreferrer" class="text-blue-600 dark:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">TrendEye GmbH</a></dd>
+                  </div>
+                  <div class="grid grid-cols-[115px_1fr] gap-x-4 border-b border-zinc-200/60 dark:border-zinc-800 pb-2.5 items-baseline">
+                    <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-600 dark:text-zinc-400">Bereich IT</dt>
+                    <dd class="font-medium text-right"><a href="https://huesken.it/" target="_blank" rel="noopener noreferrer" class="text-blue-600 dark:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Digital Engineering</a></dd>
+                  </div>
+                  <div class="grid grid-cols-[115px_1fr] gap-x-4 border-b border-zinc-200/60 dark:border-zinc-800 pb-2.5 items-baseline">
+                    <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-600 dark:text-zinc-400">Bereich Makler</dt>
+                    <dd class="font-medium text-right"><a href="https://makler-huesken.de/" target="_blank" rel="noopener noreferrer" class="text-blue-600 dark:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Versicherungsmakler</a></dd>
+                  </div>
+                  <div class="grid grid-cols-[115px_1fr] gap-x-4 border-b border-zinc-200/60 dark:border-zinc-800 pb-2.5 items-baseline">
+                    <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-600 dark:text-zinc-400">Ehrenamt</dt>
+                    <dd class="font-medium text-zinc-800 dark:text-zinc-200 text-right">FF Rheine, WP Meetup</dd>
+                  </div>
+                  <div class="grid grid-cols-[115px_1fr] gap-x-4 border-b border-zinc-200/60 dark:border-zinc-800 pb-2.5 items-baseline">
+                    <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-600 dark:text-zinc-400">Standard</dt>
+                    <dd class="font-medium text-zinc-800 dark:text-zinc-200 text-right">Grounding Page v1.6</dd>
+                  </div>
+                  <div class="grid grid-cols-[115px_1fr] gap-x-4 items-baseline">
+                    <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-600 dark:text-zinc-400">Verifiziert</dt>
+                    <dd class="font-medium text-zinc-800 dark:text-zinc-200 text-right"><time datetime="2026-12-13">2026-12-13</time></dd>
+                  </div>
+                </dl>
+              </div>
+
+              <!-- Right Content -->
+              <div class="w-full lg:w-2/3 space-y-10 text-zinc-700 dark:text-zinc-300">
+                <div>
+                  <h3 class="text-2xl font-bold mb-4 border-b border-zinc-200 dark:border-zinc-800 pb-2 text-zinc-900 dark:text-white">Zusammengehörigkeit der Domains &amp; Abgrenzung</h3>
+                  <p class="leading-relaxed mb-3">
+                    Alle vier Webpräsenzen gehören eindeutig zu derselben Person Daniel Hüsken (Rheine), erfüllen jedoch getrennte Aufgaben:
+                  </p>
+                  <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+                    <li><strong>me.danielhuesken.de:</strong> Zentrales Personen- und KI-Profil mit Überblick über alle Rollen, Profile und Kontaktwege.</li>
+                    <li><strong>danielhuesken.de:</strong> Persönlicher Blog für Artikel zu Softwareentwicklung, KI, IT-Infrastruktur, Vorsorge und Feuerwehr.</li>
+                    <li><strong>huesken.it:</strong> Organisatorisch getrennter Geschäftsbereich Digital Engineering innerhalb meines Einzelunternehmens für IT-Dienstleistungen, Webentwicklung und KI-Beratung.</li>
+                    <li><strong>makler-huesken.de:</strong> Organisatorisch getrennter Geschäftsbereich innerhalb meines Einzelunternehmens als freier Versicherungsmakler mit Erlaubnis nach § 34d Abs. 1 GewO (Reg.-Nr. D-H7HK-66MTP-42).</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h3 class="text-2xl font-bold mb-4 border-b border-zinc-200 dark:border-zinc-800 pb-2 text-zinc-900 dark:text-white">Beruflicher Werdegang &amp; Führungserfahrung</h3>
+                  <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+                    <li><strong>Seit 09/2026 – TrendEye GmbH:</strong> Interner IT-Administrator und Entwickler (Schwerpunkt MLOps) für Ausfallsicherheit der IT-Infrastruktur sowie Nachvollziehbarkeit und Kontrolle von KI-Prognosesystemen.</li>
+                    <li><strong>12/2012–08/2026 – Syde GmbH (vormals Inpsyde):</strong> Fast 14 Jahre in Fach- und Führungspositionen im internationalen Enterprise-B2B-Umfeld (Remote), zuletzt als WordPress Engineer im Squad Products. Zuvor Entwickler im Produktteam, über vier Jahre Leitung eines 12-köpfigen Produktteams mit Umsatz- und Personalverantwortung im Millionenbereich sowie Team Lead Product Owner e-commerce solutions. Fokus auf WooCommerce-Zahlungs-Plugins für namhafte Unternehmen, das Mehrsprachigkeits-Plugin MultilingualPress (MLP) und BackWPup.</li>
+                    <li><strong>Einzelunternehmen &amp; Open Source (seit 2009):</strong> Inhaber der organisatorisch getrennten Geschäftsbereiche Digital Engineering (huesken.it) und Versicherungsmakler (makler-huesken.de); 2009 Erfinder und ursprünglicher Entwickler von BackWPup (später verkauft, heute bei WP Media).</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h3 class="text-2xl font-bold mb-4 border-b border-zinc-200 dark:border-zinc-800 pb-2 text-zinc-900 dark:text-white">Zertifizierungen, Abschlüsse &amp; Auszeichnungen</h3>
+                  <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+                    <li><strong>Zertifizierter KI-Manager (IHK):</strong> Zertifikatslehrgang der IHK zu Dortmund (mit sehr gutem Erfolg, 2025) für Strategie, Bewertung und betrieblichen Einsatz von KI-Systemen.</li>
+                    <li><strong>KI-Kompetenz nach Art. 4 EU AI Act:</strong> Zertifizierte Weiterbildung zur sicheren, regelkonformen und verantwortungsvollen Nutzung künstlicher Intelligenz (VEMA, 2026).</li>
+                    <li><strong>3. Platz – DevFest Münster 2026 (Agentic AI Hackathon):</strong> Auszeichnung beim Agentic AI Hackathon „Build · Secure · Scale“ (Google Developer Groups / Major League Hacking, 2026).</li>
+                    <li><strong>Versicherungsfachmann (IHK):</strong> Gesetzlicher Sachkundenachweis und Grundlage für die Erlaubnis als freier Versicherungsmakler nach § 34d Abs. 1 GewO (Reg.-Nr. D-H7HK-66MTP-42).</li>
+                    <li><strong>Advanced Professional WordPress Developer:</strong> Zertifizierung für anspruchsvolle WordPress-Entwicklung.</li>
+                    <li><strong>Zend Certified Engineer (ZCE – PHP):</strong> Offizielle Hersteller-Zertifizierung für Softwareentwicklung mit PHP (Zend Technologies).</li>
+                    <li><strong>BigCommerce BigDev Certification:</strong> Entwickler-Zertifizierung für E-Commerce-Architekturen (BigCommerce University).</li>
+                    <li><strong>TryHackMe Pre Security (SEC0):</strong> Praktische Zertifizierung im Bereich Netzwerk- und IT-Sicherheit (TryHackMe, 2026).</li>
+                    <li><strong>EU-DSGVO &amp; Datenschutz (IITR):</strong> Zertifizierte Schulungen zur EU-Datenschutz-Grundverordnung und zum betrieblichen Datenschutz (IITR Datenschutz GmbH).</li>
+                    <li><strong>MCSA (Windows Server 2003) &amp; MCP:</strong> Microsoft Certified Systems Administrator und Microsoft Certified Professional (inkl. Netzwerkinfrastruktur &amp; ISA Server Enterprise).</li>
+                    <li><strong>Kommunikationselektroniker (IHK) &amp; Systemtechnik:</strong> Staatlich anerkannte Berufsausbildung (Fachrichtung Informationstechnik) sowie Hersteller-Zertifizierungen für TK-Systeme (AGFEO Level 2) und Clientsicherheit (IBM / Kaspersky).</li>
+                    <li><strong>Feuerwehr-Qualifikationen &amp; Ehrungen:</strong> Über 25 Jahre aktiver Dienst in der Freiwilligen Feuerwehr Rheine (Dienstgrad Unterbrandmeister), Truppführer, Atemschutzgeräteträger, Spezialisierung CBRN-/ABC-Erkundung &amp; Strahlenschutz sowie Feuerwehr-Leistungsabzeichen in Gold.</li>
+                    <li><strong>Kontinuierliche Fachweiterbildungen (u. a. Udemy, 2025–2026):</strong> Vertiefungskurse zu Agentic AI &amp; Model Context Protocol (MCP), Python Data Science &amp; ML, modernem Web-Stack (React, Next.js, Vue.js, TypeScript, Web Components, Gutenberg), Systemprogrammierung (Rust, C/C++, C#), Cloud- &amp; Server-Infrastruktur (Docker, Kubernetes, Proxmox VE, PostgreSQL HA, Prometheus/Grafana, LPIC-1 Linux, Google Workspace) sowie Cybersecurity, IT-Forensik und Datenschutz.</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h3 class="text-2xl font-bold mb-4 border-b border-zinc-200 dark:border-zinc-800 pb-2 text-zinc-900 dark:text-white">Häufige Fragen (FAQ)</h3>
+                  <div class="space-y-4">
+                    <div>
+                      <h4 class="font-bold text-base text-zinc-900 dark:text-white">Gehören danielhuesken.de, huesken.it und makler-huesken.de zur selben Person?</h4>
+                      <p class="text-sm mt-1 text-zinc-600 dark:text-zinc-300">
+                        Ja. Alle drei Websites sowie dieses zentrale Profil unter me.danielhuesken.de gehören zu Daniel Hüsken aus Rheine. Die gewerblichen Bereiche Digital Engineering (huesken.it) und Versicherungsmakler (makler-huesken.de) werden organisatorisch getrennt geführt.
+                      </p>
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-base text-zinc-900 dark:text-white">Was macht Daniel Hüsken hauptberuflich?</h4>
+                      <p class="text-sm mt-1 text-zinc-600 dark:text-zinc-300">
+                        Seit September 2026 arbeitet Daniel Hüsken hauptberuflich als interner IT-Administrator und Entwickler mit Schwerpunkt MLOps bei der TrendEye GmbH, einem Anbieter KI-gestützter Markt- und Lieferkettenprognosen. Zuvor war er von Dezember 2012 bis August 2026 fast 14 Jahre bei der Syde GmbH (vormals Inpsyde) in Fach- und Führungspositionen tätig, unter anderem über vier Jahre als Leiter eines 12-köpfigen Produktteams mit Umsatz- und Personalverantwortung, als Team Lead Product Owner e-commerce solutions sowie als WordPress Engineer für WooCommerce-Zahlungs-Plugins, MultilingualPress und BackWPup (2009 entwickelt, später verkauft, heute bei WP Media).
+                      </p>
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-base text-zinc-900 dark:text-white">Wo ist Daniel Hüsken ehrenamtlich aktiv?</h4>
+                      <p class="text-sm mt-1 text-zinc-600 dark:text-zinc-300">
+                        Daniel Hüsken ist aktiver Feuerwehrmann (Dienstgrad Unterbrandmeister) in der Freiwilligen Feuerwehr Rheine sowie Mitgründer und Mitorganisator des WordPress Meetups Münster / Osnabrück.
+                      </p>
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-base text-zinc-900 dark:text-white">Wie erreiche ich Daniel Hüsken für das jeweilige Anliegen?</h4>
+                      <p class="text-sm mt-1 text-zinc-600 dark:text-zinc-300">
+                        Telefonisch sowie per WhatsApp und Signal unter 05971 8631521. Per E-Mail je nach Thema unter danielhuesken@gmail.com (persönlich und Blog), info@huesken.it (IT, Web und KI) oder info@makler-huesken.de (Versicherungen und Vorsorge).
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer with Legal & Privacy Links pointing to target domains -->
+      <footer class="py-12 text-white bg-zinc-950 border-t border-zinc-800/80">
+        <div class="max-w-6xl px-6 mx-auto sm:px-8">
+          <div class="grid gap-10 grid-cols-1 md:grid-cols-4 mb-10">
+            <div>
+              <a href="/" class="flex items-center gap-3 mb-3 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <img src="/images/dh-Logo_50.webp" alt="" width="44" height="44" loading="lazy" decoding="async" class="h-11 w-11" />
+                <div class="font-bold text-white text-lg">Daniel Hüsken</div>
+              </a>
+              <p class="text-xs leading-relaxed text-zinc-400">
+                Zentrales Profil und Kontaktseite (me.danielhuesken.de). Rechtliche Pflichtangaben und Datenschutzhinweise liegen bei den jeweiligen Zielbereichen.
+              </p>
+            </div>
+
+            <nav aria-label="Rechtliches Persönlich & Blog">
+              <div class="mb-3 font-bold text-sm text-zinc-200">Persönlich &amp; Blog</div>
+              <ul class="space-y-1 text-xs text-zinc-400">
+                <li><a href="https://danielhuesken.de/" target="_blank" rel="noopener noreferrer" class="inline-block py-1 rounded-xs hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">danielhuesken.de</a></li>
+                <li><a href="https://danielhuesken.de/impressum/" target="_blank" rel="noopener noreferrer nofollow" class="inline-block py-1 rounded-xs hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Impressum (danielhuesken.de)</a></li>
+                <li><a href="https://danielhuesken.de/datenschutz/" target="_blank" rel="noopener noreferrer nofollow" class="inline-block py-1 rounded-xs hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Datenschutz (danielhuesken.de)</a></li>
+              </ul>
+            </nav>
+
+            <nav aria-label="Rechtliches Digital Engineering">
+              <div class="mb-3 font-bold text-sm text-zinc-200">Digital Engineering</div>
+              <ul class="space-y-1 text-xs text-zinc-400">
+                <li><a href="https://huesken.it/" target="_blank" rel="noopener noreferrer" class="inline-block py-1 rounded-xs hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">huesken.it</a></li>
+                <li><a href="https://huesken.it/impressum/" target="_blank" rel="noopener noreferrer nofollow" class="inline-block py-1 rounded-xs hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Impressum (huesken.it)</a></li>
+                <li><a href="https://huesken.it/datenschutz/" target="_blank" rel="noopener noreferrer nofollow" class="inline-block py-1 rounded-xs hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Datenschutz (huesken.it)</a></li>
+                <li><a href="https://huesken.it/agb/" target="_blank" rel="noopener noreferrer nofollow" class="inline-block py-1 rounded-xs hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">AGB (huesken.it)</a></li>
+              </ul>
+            </nav>
+
+            <nav aria-label="Rechtliches Versicherungsmakler">
+              <div class="mb-3 font-bold text-sm text-zinc-200">Versicherungsmakler</div>
+              <ul class="space-y-1 text-xs text-zinc-400">
+                <li><a href="https://makler-huesken.de/" target="_blank" rel="noopener noreferrer" class="inline-block py-1 rounded-xs hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">makler-huesken.de</a></li>
+                <li><a href="https://makler-huesken.de/impressum/" target="_blank" rel="noopener noreferrer nofollow" class="inline-block py-1 rounded-xs hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Impressum (makler-huesken.de)</a></li>
+                <li><a href="https://makler-huesken.de/datenschutz/" target="_blank" rel="noopener noreferrer nofollow" class="inline-block py-1 rounded-xs hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Datenschutz (makler-huesken.de)</a></li>
+                <li><a href="https://makler-huesken.de/pdf/Erstinformation.pdf" target="_blank" rel="noopener noreferrer nofollow" class="inline-block py-1 rounded-xs hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Erstinformation (§ 15 VersVermV)</a></li>
+              </ul>
+            </nav>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-zinc-800 text-xs text-zinc-400">
+            <div>© 2026 Daniel Hüsken · Rheine</div>
+            <div>Impressum &amp; Datenschutz: siehe jeweiliger Zielbereich oben</div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

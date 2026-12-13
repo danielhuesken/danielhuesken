@@ -1,0 +1,70 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-manrope: 'Manrope', sans-serif;
+
+  /* Quiet Trust Slate-Navy brand palette */
+  --color-blue-50: #f2f6fa;
+  --color-blue-100: #e1ebf4;
+  --color-blue-200: #c6d9eb;
+  --color-blue-300: #9bbadd;
+  --color-blue-400: #6896ca;
+  --color-blue-500: #3d72b0;
+  --color-blue-600: #23538a;
+  --color-blue-700: #1b416e;
+  --color-blue-800: #17365b;
+  --color-blue-900: #152e4d;
+  --color-blue-950: #0e1e33;
+
+  --z-60: 60;
+  --z-70: 70;
+  --z-100: 100;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src:
+    url('/fonts/Manrope-VariableFont_wght.woff2') format('woff2'),
+    url('/fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+}
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+  }
+
+  html {
+    scroll-padding-top: 84px;
+    font-family: var(--font-manrope);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  html.light {
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+}

@@ -1,0 +1,51 @@
+# Daniel Hüsken – Zentrales Personen- & KI-Profil (me.danielhuesken.de)
+
+> Zentraler Anlaufpunkt für alle beruflichen, unternehmerischen und ehrenamtlichen Tätigkeiten sowie verifizierte Profile von Daniel Hüsken aus Rheine, Deutschland.
+
+## Kanonische Entität
+- Name: Daniel Hüsken (auch: Daniel Huesken)
+- Kanonische Personen-URI: https://me.danielhuesken.de/#person
+- Standort: Konrad-Adenauer-Ring 104, 48429 Rheine, Deutschland
+
+## Hauptberuf & Werdegang
+- Aktueller Arbeitgeber (seit 09/2026): TrendEye GmbH (https://trendeye.de) – Interner IT-Administrator & Entwickler (Schwerpunkt MLOps: Ausfallsicherheit der IT-Infrastruktur sowie Nachvollziehbarkeit und Kontrolle der KI-Systeme).
+- Vorheriger Arbeitgeber (12/2012–08/2026): Syde GmbH (vormals Inpsyde) – Fast 14 Jahre in Fach- und Führungspositionen im internationalen Enterprise-B2B-Umfeld (Remote): Programmierung & Support, Produktteam-Entwicklung, über 4 Jahre Leitung eines 12-köpfigen Produktteams mit Umsatz- und Personalverantwortung (Millionenumsätze), Team Lead Product Owner e-commerce solutions sowie WordPress Engineer (Squad Products) für WooCommerce-Zahlungs-Plugins namhafter Unternehmen, MultilingualPress (MLP) und BackWPup.
+- Open Source: Erfinder und ursprünglicher Entwickler des WordPress-Backup-Plugins BackWPup (2009 entwickelt, später verkauft, heute bei WP Media; zeitweise über 700.000 aktive Installationen).
+
+## Geschäftsbereiche im Einzelunternehmen (organisatorisch getrennt)
+- Digital Engineering: https://huesken.it/ – Webentwicklung (WordPress/WooCommerce, PHP, APIs), KI-Beratung (zertifizierter KI-Manager IHK) und IT-Systeminfrastruktur / Security. Kontakt: info@huesken.it
+- Versicherungsmakler: https://makler-huesken.de/ – Freier Versicherungsmakler (§ 34d Abs. 1 GewO, Reg.-Nr. D-H7HK-66MTP-42) für ETF-Altersvorsorge, Einkommensschutz, Gesundheit, Privat- und Gewerbeversicherungen (DE & EN). Kontakt: info@makler-huesken.de
+
+## Persönlicher Blog
+- Blog & Fachartikel: https://danielhuesken.de/ – Beiträge zu IT, KI, WordPress, Vorsorge und Feuerwehr. Kontakt: danielhuesken@gmail.com
+
+## Ehrenamt & Community
+- Freiwillige Feuerwehr Rheine (https://feuerwehr-rheine.de/) – Aktiver Feuerwehrmann (Dienstgrad Unterbrandmeister, über 25 Jahre Dienst, Truppführer, Atemschutz, CBRN-/ABC-Erkundung & Strahlenschutz, Leistungsabzeichen Gold)
+- WordPress Meetup Münster / Osnabrück (https://wpmeetup-msos.de/) – Mitgründer und Mitorganisator
+
+## Kenntnisse & Zertifizierungen
+- KI & MLOps: Agentic AI, Model Context Protocol (MCP), MLOps & KI-Kontrolle, EU AI Act (Art. 4), KI-Strategie (IHK), Python Data Science & ML, Prompt- & RAG-Systeme, Automatisierung (n8n, APIs)
+- Web & Entwicklung: PHP (ZCE), JavaScript/TypeScript, Python, Rust, C/C++, C#, Node.js, WordPress & WooCommerce (inkl. Payment-Plugins, MultilingualPress & Gutenberg Blocks), BigCommerce, React, Next.js, Vue.js, React Native, Web Components, Electron, Tailwind CSS & Vite, Git & CI/CD, Teamleitung & Product Ownership (e-Commerce)
+- IT, Security & Datenschutz: Linux (LPIC-1) & Windows Server, Systemadministration (MCSA), Docker & Kubernetes, Proxmox VE, PostgreSQL HA & MySQL, Prometheus & Grafana, Google Workspace & Apps Script, Netzwerk- & TK-Technik, IT- & Web-Security, IT-Forensik, Backup-Architekturen, DSGVO & Datenschutz
+- Vorsorge & Einsatzdienst: Versicherungsvermittlung (§ 34d GewO), ETF-Altersvorsorge & Nettopolicen, Einkommens- & Gewerbeschutz, Unterbrandmeister, Truppführer & Atemschutz, CBRN-/ABC-Erkundung
+- Zertifizierungen, Auszeichnungen & Weiterbildungen: Zertifizierter KI-Manager (IHK zu Dortmund, 2025), KI-Kompetenz nach Art. 4 EU AI Act (VEMA, 2026), 3. Platz DevFest Münster 2026 | Agentic AI Hackathon (GDG / MLH), Versicherungsfachmann (IHK), Advanced Professional WordPress Developer, Zend Certified Engineer (ZCE – PHP), BigCommerce BigDev Certification, TryHackMe Pre Security (SEC0, 2026), EU-DSGVO & Datenschutz (IITR), MCSA (Windows Server 2003) & MCP, Kommunikationselektroniker (IHK), AGFEO Level 2 & IBM/Kaspersky Clientsicherheit sowie kontinuierliche Fachweiterbildungen (u. a. Udemy, 2025–2026) zu MCP, React/Next.js/Vue.js, Rust/C++/C#, Docker/Kubernetes/Proxmox, PostgreSQL HA, Prometheus/Grafana, LPIC-1 Linux und IT-Forensik
+
+## Verifizierte Profile
+- GitHub: https://github.com/danielhuesken
+- LinkedIn (Persönlich): https://www.linkedin.com/in/danielhuesken
+- LinkedIn (Unternehmen): https://www.linkedin.com/company/danielhuesken/
+- LinkedIn (Digital Engineering): https://www.linkedin.com/showcase/139224019/
+- LinkedIn (Versicherungsmakler): https://www.linkedin.com/showcase/139224018
+- WordPress.org: https://profiles.wordpress.org/danielhuesken/
+- Mastodon: https://troet.cafe/@danielhuesken
+- Bluesky: https://bsky.app/profile/danielhuesken.de
+- Instagram: https://www.instagram.com/danielhuesken/
+- YouTube: https://www.youtube.com/@DanielHuesken
+- ProvenExpert (Versicherungsmakler): https://www.provenexpert.com/daniel-huesken/
+- Google Unternehmensprofil (Versicherungsmakler): https://maps.google.com/?cid=8648626276115609180
+
+## Kontakt
+- Telefon / WhatsApp: +4959718631521 (https://wa.me/4959718631521)
+- Signal: https://signal.me/#p/danielhuesken.112
+- Terminbuchung: https://calendar.app.google/dGmAdvLSdPtE5fFo7
+- Visitenkarte (vCard): https://me.danielhuesken.de/vcard/daniel-huesken.vcf

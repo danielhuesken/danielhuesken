@@ -1,0 +1,19 @@
+{
+  "name": "me.danielhuesken.de",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "generate:qr": "node generate-qr.js",
+    "build": "node generate-qr.js && vite build && node inline-assets.js",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.2",
+    "glob": "^14.0.3",
+    "qrcode": "^1.5.4",
+    "tailwindcss": "^4.2.2",
+    "vite": "^8.0.5"
+  }
+}

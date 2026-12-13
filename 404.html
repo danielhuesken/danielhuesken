@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      (function () {
+        var stored = null;
+        try {
+          stored = localStorage.getItem('color-theme');
+        } catch (e) {}
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var root = document.documentElement;
+        if (stored === 'dark' || (stored === null && prefersDark)) {
+          root.classList.add('dark');
+          root.classList.remove('light');
+        } else {
+          root.classList.remove('dark');
+          if (stored === 'light') root.classList.add('light');
+        }
+      })();
+    </script>
+    <title>Seite nicht gefunden (404) | Daniel Hüsken</title>
+    <meta name="robots" content="noindex, follow" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" type="image/x-icon" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body class="leading-normal bg-white text-zinc-800 dark:bg-zinc-950 dark:text-zinc-100 min-h-screen flex items-center justify-center p-6">
+    <main class="max-w-md w-full text-center bg-zinc-50/70 dark:bg-zinc-900/60 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl p-8">
+      <img src="/images/dh-Logo_2.webp" alt="Daniel Hüsken Logo" width="64" height="64" decoding="async" class="w-16 h-16 mx-auto mb-6" />
+      <h1 class="text-3xl font-bold text-zinc-900 dark:text-white mb-3">404 - Seite nicht gefunden</h1>
+      <p class="text-sm text-zinc-600 dark:text-zinc-300 mb-6">
+        Die angeforderte Seite existiert unter me.danielhuesken.de nicht. Auf der Startseite findest du alle Profile, Geschäftsfelder und Kontaktmöglichkeiten.
+      </p>
+      <a href="/" class="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-xl transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+        Zur Startseite
+      </a>
+    </main>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
