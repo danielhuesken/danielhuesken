@@ -23,7 +23,7 @@
   - Telefon / WhatsApp: `+49 5971 8631521` (`05971 8631521`, `https://wa.me/4959718631521`)
   - Signal: `https://signal.me/#p/danielhuesken.112`
   - Terminbuchung: `https://calendar.app.google/dGmAdvLSdPtE5fFo7`
-  - E-Mails: `danielhuesken@gmail.com` (Persönlich & Blog), `info@huesken.it` (Digital Engineering), `info@makler-huesken.de` (Versicherungsmakler). **Niemals** die frühere `mail@`-Domainadresse oder private Mobilfunknummern verwenden.
+  - E-Mails: `danielhuesken@gmail.com` (Persönlich & Blog), `info@huesken.it` (Digital Engineering), `info@makler-huesken.de` (Versicherungsmakler). `danielhuesken@gmail.com` ist die öffentliche Hauptadresse (Google Chat, Meet usw.; ab 2027 kein Versand mehr über die Domainadresse aus Gmail heraus). Die Domainadresse `mail@danielhuesken.de` besteht weiter und bleibt die Git-Autorenadresse für Commits (nicht ändern), wird aber nicht als Kontaktadresse auf der Website, in `llms.txt`, `webmcp.js`, vCard oder QR-Codes angegeben. Private Mobilfunknummern niemals verwenden.
 - **Impressum & Datenschutz:** Keine eigenen Impressums- oder Datenschutzseiten unter `me.danielhuesken.de` anlegen; im Footer immer direkt auf die jeweiligen Zielbereiche (`danielhuesken.de`, `huesken.it`, `makler-huesken.de`) verlinken.
 - **Relevante Daten konsistent halten:** Änderungen an Profil-, Kenntnis-, Zertifizierungs- oder Kontaktdaten immer synchron in `index.html` (sichtbar + JSON-LD), `public/llms.txt`, `src/webmcp.js` und ggf. `generate-qr.js` / `public/vcard/daniel-huesken.vcf` sowie `README.md` pflegen.
 
