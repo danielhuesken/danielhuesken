@@ -157,6 +157,7 @@ const PROFILE_DATA = {
     bookingUrl: 'https://calendar.app.google/dGmAdvLSdPtE5fFo7',
     emails: {
       personal: 'danielhuesken@gmail.com',
+      personalAlternate: 'mail@danielhuesken.de',
       digitalEngineering: 'info@huesken.it',
       insuranceBroker: 'info@makler-huesken.de',
     },
