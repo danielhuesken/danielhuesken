@@ -13,7 +13,7 @@ ADR;CHARSET=UTF-8;TYPE=WORK:;;Konrad-Adenauer-Ring 104;Rheine;NRW;48429;Germany
 URL;CHARSET=UTF-8:https://me.danielhuesken.de
 URL;TYPE=WORK;CHARSET=UTF-8:https://huesken.it
 URL;TYPE=WORK;CHARSET=UTF-8:https://makler-huesken.de
-URL;CHARSET=UTF-8:https://danielhuesken.de
+URL;TYPE=HOME;CHARSET=UTF-8:https://danielhuesken.de
 X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/danielhuesken
 X-SOCIALPROFILE;TYPE=github:https://github.com/danielhuesken
 X-SOCIALPROFILE;TYPE=mastodon:https://troet.cafe/@danielhuesken
