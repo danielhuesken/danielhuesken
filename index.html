@@ -240,7 +240,11 @@
               {
                 "@type": "EducationalOccupationalCredential",
                 "credentialCategory": "degree",
-                "name": "Kommunikationselektroniker (Fachrichtung Informationstechnik)"
+                "name": "Kommunikationselektroniker (Fachrichtung Informationstechnik)",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "Industrie- und Handelskammer zu Münster"
+                }
               }
             ],
             "award": [
@@ -249,6 +253,8 @@
             ],
             "knowsAbout": [
               "IT-Administration & Systeminfrastruktur",
+              "UNIX-, Linux- & Windows-Systemtechnik",
+              "SAP Business One (SAP B1) & Branchensoftware",
               "MLOps & KI-Kontrolle",
               "Agentic AI & EU AI Act",
               "Model Context Protocol (MCP) & KI-Agenten",
@@ -350,7 +356,6 @@
           <div class="flex items-center gap-2 sm:gap-3">
             <nav aria-label="Hauptnavigation" class="hidden md:flex items-center gap-6 text-sm font-semibold text-zinc-700 dark:text-zinc-200 mr-2">
               <a href="#bereiche" class="py-1.5 hover:text-blue-600 dark:hover:text-blue-400 transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Bereiche</a>
-              <a href="#kenntnisse" class="py-1.5 hover:text-blue-600 dark:hover:text-blue-400 transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Kenntnisse</a>
               <a href="#profile" class="py-1.5 hover:text-blue-600 dark:hover:text-blue-400 transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Social Media</a>
               <a href="#kontakt" class="py-1.5 hover:text-blue-600 dark:hover:text-blue-400 transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Kontakt</a>
               <a href="#ki-profil" class="py-1.5 hover:text-blue-600 dark:hover:text-blue-400 transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">KI-Profil</a>
@@ -375,7 +380,6 @@
         <nav id="mobile-nav" aria-label="Mobile Navigation" class="hidden md:hidden pt-3 pb-2 mt-2 border-t border-zinc-200/80 dark:border-zinc-800">
           <ul class="flex flex-col gap-1 text-sm font-semibold text-zinc-700 dark:text-zinc-200">
             <li><a href="#bereiche" class="block px-3 py-2 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Bereiche</a></li>
-            <li><a href="#kenntnisse" class="block px-3 py-2 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Kenntnisse</a></li>
             <li><a href="#profile" class="block px-3 py-2 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Social Media</a></li>
             <li><a href="#kontakt" class="block px-3 py-2 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">Kontakt</a></li>
             <li><a href="#ki-profil" class="block px-3 py-2 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">KI-Profil</a></li>
@@ -527,48 +531,6 @@
                   <a href="https://wpmeetup-msos.de/" target="_blank" rel="noopener noreferrer" class="text-zinc-600 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 hover:underline rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">WP Meetup MS/OS</a>
                 </div>
               </article>
-            </div>
-
-            <!-- Kompakte Kenntnisse-Übersicht (Tag-Wolke) -->
-            <div id="kenntnisse" class="mt-12 pt-12 border-t border-zinc-200/80 dark:border-zinc-800">
-              <h3 class="mb-6 font-bold text-xl sm:text-2xl text-zinc-900 dark:text-white text-center">Kenntnisse &amp; Schwerpunkte</h3>
-              <div class="max-w-5xl mx-auto p-6 sm:p-8 bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800 rounded-2xl">
-                <ul class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5" aria-label="Kenntnisse und Schwerpunkte">
-                  <li class="inline-flex items-center px-3.5 py-1.5 text-sm sm:text-base font-bold text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/70 rounded-xl">Agentic AI &amp; MCP</li>
-                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">Python &amp; Data Science</li>
-                  <li class="inline-flex items-center px-3.5 py-1.5 text-sm sm:text-base font-bold text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/70 rounded-xl">WordPress</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Docker &amp; Kubernetes</li>
-                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">PHP (ZCE)</li>
-                  <li class="inline-flex items-center px-3.5 py-1.5 text-sm sm:text-base font-bold text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/70 rounded-xl">MLOps &amp; KI-Kontrolle</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Proxmox VE</li>
-                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">React &amp; Next.js</li>
-                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">IT- &amp; Web-Security</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">PostgreSQL &amp; MySQL</li>
-                  <li class="inline-flex items-center px-3.5 py-1.5 text-sm sm:text-base font-bold text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/70 rounded-xl">Versicherungsvermittlung (§ 34d)</li>
-                  <li class="inline-flex items-center px-3.5 py-1.5 text-sm sm:text-base font-bold text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/70 rounded-xl">WooCommerce</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Gutenberg Blocks</li>
-                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">TypeScript &amp; JavaScript</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Prometheus &amp; Grafana</li>
-                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">Linux (LPIC-1) &amp; Windows Server</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Vue.js</li>
-                  <li class="inline-flex items-center px-3.5 py-1.5 text-sm sm:text-base font-bold text-blue-700 dark:text-blue-300 bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/70 rounded-xl">KI-Strategie (IHK) &amp; EU AI Act</li>
-                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">DSGVO &amp; Datenschutz</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Rust, C/C++ &amp; C#</li>
-                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">ETF-Altersvorsorge &amp; Nettopolicen</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Tailwind CSS &amp; Vite</li>
-                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">Feuerwehr (Unterbrandmeister)</li>
-                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">Teamleitung &amp; Product Ownership</li>
-                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">WooCommerce Payment-Plugins</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">MultilingualPress</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">BigCommerce</li>
-                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">Google Workspace &amp; Apps Script</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">React Native &amp; Electron</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">Web Components</li>
-                  <li class="inline-flex items-center px-3 py-1.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 bg-zinc-100/90 dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-700/80 rounded-xl">CBRN-/ABC-Erkundung &amp; Atemschutz</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">IT-Forensik</li>
-                  <li class="inline-flex items-center px-2.5 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-300 bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/70 dark:border-zinc-800 rounded-lg">TK-Systeme</li>
-                </ul>
-              </div>
             </div>
           </div>
         </section>
@@ -868,9 +830,24 @@
                 <div>
                   <h3 class="text-2xl font-bold mb-4 border-b border-zinc-200 dark:border-zinc-800 pb-2 text-zinc-900 dark:text-white">Beruflicher Werdegang &amp; Führungserfahrung</h3>
                   <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
-                    <li><strong>Seit 09/2026 – TrendEye GmbH:</strong> Interner IT-Administrator und Entwickler (Schwerpunkt MLOps) für Ausfallsicherheit der IT-Infrastruktur sowie Nachvollziehbarkeit und Kontrolle von KI-Prognosesystemen.</li>
-                    <li><strong>12/2012–08/2026 – Syde GmbH (vormals Inpsyde):</strong> Fast 14 Jahre in Fach- und Führungspositionen im internationalen Enterprise-B2B-Umfeld (Remote), zuletzt als WordPress Engineer im Squad Products. Zuvor Entwickler im Produktteam, über vier Jahre Leitung eines 12-köpfigen Produktteams mit Umsatz- und Personalverantwortung im Millionenbereich sowie Team Lead Product Owner e-commerce solutions. Fokus auf WooCommerce-Zahlungs-Plugins für namhafte Unternehmen, das Mehrsprachigkeits-Plugin MultilingualPress (MLP) und BackWPup.</li>
-                    <li><strong>Einzelunternehmen &amp; Open Source (seit 2009):</strong> Inhaber der organisatorisch getrennten Geschäftsbereiche Digital Engineering (huesken.it) und Versicherungsmakler (makler-huesken.de); 2009 Erfinder und ursprünglicher Entwickler von BackWPup (später verkauft, heute bei WP Media).</li>
+                    <li><strong>Seit 09/2026 – TrendEye GmbH (Ibbenbüren):</strong> Interner IT-Administrator und Entwickler (Schwerpunkt MLOps) für Ausfallsicherheit der IT-Infrastruktur sowie Nachvollziehbarkeit und Kontrolle von KI-Prognosesystemen.</li>
+                    <li><strong>Einzelunternehmen &amp; Open Source (Rheine, seit 2009):</strong> Inhaber der organisatorisch getrennten Geschäftsbereiche Digital Engineering (huesken.it) und freier Versicherungsmakler (makler-huesken.de); 2009 Erfinder und ursprünglicher Entwickler von BackWPup (später verkauft, heute bei WP Media).</li>
+                    <li><strong>12/2012–08/2026 – Syde GmbH (vormals Inpsyde, Damme / Full Remote):</strong> Fast 14 Jahre in Fach- und Führungspositionen im internationalen Enterprise-B2B-Umfeld, zuletzt als WordPress Engineer (Squad Products). Zuvor Entwickler im Produktteam, über vier Jahre Leitung eines 12-köpfigen Produktteams mit Umsatz- und Personalverantwortung im Millionenbereich sowie Team Lead Product Owner e-commerce solutions (WooCommerce-Zahlungs-Plugins für namhafte Unternehmen, MultilingualPress und BackWPup).</li>
+                    <li><strong>04/2007–11/2012 – Hövermann IT-Gruppe / SoftChip EDV-Systeme GmbH (Ibbenbüren):</strong> IT-Systemtechniker sowie Support für SAP Business One (SAP B1), Handwerker-Branchensoftware und modulare Telekommunikationsanlagen (AGFEO).</li>
+                    <li><strong>01/2005–06/2005 – ATRIOS GmbH (Rheine):</strong> IT-Systemtechniker für Kundennetzwerke, IT-Wartung, Kundenbetreuung und Programmentwicklung in PHP.</li>
+                    <li><strong>11/1999–06/2004 – TACOS GmbH (Münster):</strong> Fast fünf Jahre Service-Techniker und Anwendungsberater für CAD-Systeme unter Windows und UNIX, Kundennetzwerk-Integration, Anwenderschulungen sowie Administration von Firmennetzwerk, E-Mail-Server und Webauftritt.</li>
+                    <li><strong>10/1998–10/1999 – Computer Corner Rheine &amp; BOG Informationstechnologie &amp; Services GmbH (Münster):</strong> Techniker für Computer- und Netzwerksysteme (Windows NT, Novell NetWare) bei Computer Corner Rheine (10/1998–06/1999) sowie Kundendiensttechniker im Außendienst für Siemens-Nixdorf-(SNI-)Systemlösungen in Handel, öffentlicher Verwaltung und Versicherungen bei BOG (07/1999–10/1999).</li>
+                    <li><strong>08/1994–05/1998 – Ratiodata EDV-Services GmbH (Rheine):</strong> Berufsausbildung zum Kommunikationselektroniker (Fachrichtung Informationstechnik, IHK zu Münster, Abschluss 01/1998) und anschließende Übernahme als Angestellter für Netzwerkinstallation und Mehrplatzsysteme.</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h3 class="text-2xl font-bold mb-4 border-b border-zinc-200 dark:border-zinc-800 pb-2 text-zinc-900 dark:text-white">Kenntnisse &amp; Technologieschwerpunkte</h3>
+                  <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+                    <li><strong>KI, MLOps &amp; Automatisierung:</strong> Agentic AI, Model Context Protocol (MCP), MLOps &amp; KI-Kontrolle, EU AI Act (Art. 4), KI-Strategie (IHK), Python Data Science &amp; ML, Prompt- &amp; RAG-Systeme, Automatisierung (n8n, APIs).</li>
+                    <li><strong>Web-, E-Commerce- &amp; Softwareentwicklung:</strong> PHP (ZCE), JavaScript / TypeScript, Python, Rust, C/C++, C#, Node.js, WordPress (inkl. Gutenberg Blocks &amp; MultilingualPress), WooCommerce (inkl. Payment-Plugins), BigCommerce, React, Next.js, Vue.js, React Native, Web Components, Electron, Tailwind CSS &amp; Vite, Git &amp; CI/CD, Technische Teamleitung &amp; Product Ownership.</li>
+                    <li><strong>IT-Infrastruktur, ERP, Security &amp; Datenschutz:</strong> Linux (LPIC-1), UNIX &amp; Windows Server (MCSA), Docker &amp; Kubernetes, Proxmox VE, PostgreSQL HA &amp; MySQL, Prometheus &amp; Grafana, SAP Business One (SAP B1), Google Workspace &amp; Apps Script, Netzwerk- &amp; TK-Systeme (AGFEO), IT- &amp; Web-Security, IT-Forensik, Backup-Architekturen, DSGVO &amp; Datenschutz.</li>
+                    <li><strong>Vorsorge &amp; Einsatzdienst:</strong> Versicherungsvermittlung (§ 34d GewO), ETF-Altersvorsorge &amp; Nettopolicen, Einkommens- &amp; Gewerbeschutz, Freiwillige Feuerwehr (Unterbrandmeister, Truppführer, Atemschutz, CBRN-/ABC-Erkundung &amp; Strahlenschutz).</li>
                   </ul>
                 </div>
 
